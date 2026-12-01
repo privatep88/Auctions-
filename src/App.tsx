@@ -1,22 +1,52 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { AuctionProvider, useAuction } from './context/AuctionContext';
 import { Navbar } from './components/Navbar';
 import { HomeAndCatalogView } from './components/HomeAndCatalogView';
-import { LiveTheaterView } from './components/LiveTheaterView';
 import { VehicleDetailModal } from './components/VehicleDetailModal';
-import { CompareStudioModal } from './components/CompareStudioModal';
 import { AuthModal } from './components/AuthModal';
 import { DialogModal } from './components/DialogModal';
-import { WorkspaceView } from './components/WorkspaceView';
-import { ProviderPortalView } from './components/ProviderPortalView';
-import { AdminPortalView } from './components/AdminPortalView';
-import { ExecutiveDashboardView } from './components/ExecutiveDashboardView';
-import { FinanceCenterView } from './components/FinanceCenterView';
-import { ReportsCenterView } from './components/ReportsCenterView';
-import { HelpAndGuideView } from './components/HelpAndGuideView';
-import { AuctionCalendarView } from './components/AuctionCalendarView';
 import { Footer } from './components/Footer';
 import { BrandLogo } from './components/BrandLogo';
+
+const LiveTheaterView = lazy(() =>
+  import('./components/LiveTheaterView').then((m) => ({ default: m.LiveTheaterView }))
+);
+const CompareStudioModal = lazy(() =>
+  import('./components/CompareStudioModal').then((m) => ({ default: m.CompareStudioModal }))
+);
+const WorkspaceView = lazy(() =>
+  import('./components/WorkspaceView').then((m) => ({ default: m.WorkspaceView }))
+);
+const ProviderPortalView = lazy(() =>
+  import('./components/ProviderPortalView').then((m) => ({ default: m.ProviderPortalView }))
+);
+const AdminPortalView = lazy(() =>
+  import('./components/AdminPortalView').then((m) => ({ default: m.AdminPortalView }))
+);
+const ExecutiveDashboardView = lazy(() =>
+  import('./components/ExecutiveDashboardView').then((m) => ({ default: m.ExecutiveDashboardView }))
+);
+const FinanceCenterView = lazy(() =>
+  import('./components/FinanceCenterView').then((m) => ({ default: m.FinanceCenterView }))
+);
+const ReportsCenterView = lazy(() =>
+  import('./components/ReportsCenterView').then((m) => ({ default: m.ReportsCenterView }))
+);
+const HelpAndGuideView = lazy(() =>
+  import('./components/HelpAndGuideView').then((m) => ({ default: m.HelpAndGuideView }))
+);
+const AuctionCalendarView = lazy(() =>
+  import('./components/AuctionCalendarView').then((m) => ({ default: m.AuctionCalendarView }))
+);
+
+const ViewFallback: React.FC<{ lang: 'ar' | 'en' }> = ({ lang }) => (
+  <div className="max-w-[1440px] mx-auto px-4 lg:px-6 py-16 flex flex-col items-center justify-center text-xs text-[#5C6F88]">
+    <div className="w-36 h-1 bg-[#DDE5EE] rounded-full overflow-hidden mb-3">
+      <div className="h-full w-2/3 saaed-ribbon-gradient animate-pulse" />
+    </div>
+    <span>{lang === 'ar' ? 'جاري تحميل القسم...' : 'Loading section...'}</span>
+  </div>
+);
 
 const AppShell: React.FC = () => {
   const { view, loading, lang } = useAuction();
@@ -43,22 +73,26 @@ const AppShell: React.FC = () => {
         {(view === 'home' || view === 'live' || view === 'upcoming' || view === 'catalog' || view === 'results') && (
           <HomeAndCatalogView />
         )}
-        {view === 'calendar' && <AuctionCalendarView />}
-        {view === 'theater' && <LiveTheaterView />}
-        {view === 'workspace' && <WorkspaceView />}
-        {view === 'provider' && <ProviderPortalView />}
-        {view === 'admin' && <AdminPortalView />}
-        {view === 'executive' && <ExecutiveDashboardView />}
-        {view === 'finance' && <FinanceCenterView />}
-        {view === 'reports' && <ReportsCenterView />}
-        {(view === 'howto' || view === 'help') && <HelpAndGuideView section={view} />}
+        <Suspense fallback={<ViewFallback lang={lang} />}>
+          {view === 'calendar' && <AuctionCalendarView />}
+          {view === 'theater' && <LiveTheaterView />}
+          {view === 'workspace' && <WorkspaceView />}
+          {view === 'provider' && <ProviderPortalView />}
+          {view === 'admin' && <AdminPortalView />}
+          {view === 'executive' && <ExecutiveDashboardView />}
+          {view === 'finance' && <FinanceCenterView />}
+          {view === 'reports' && <ReportsCenterView />}
+          {(view === 'howto' || view === 'help') && <HelpAndGuideView section={view} />}
+        </Suspense>
       </main>
 
       <Footer />
 
       {/* Global Interactive Modals */}
       <VehicleDetailModal />
-      <CompareStudioModal />
+      <Suspense fallback={null}>
+        <CompareStudioModal />
+      </Suspense>
       <AuthModal />
       <DialogModal />
     </div>

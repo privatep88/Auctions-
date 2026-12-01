@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Car } from 'lucide-react';
+import { resolvePublicAssetUrl } from '../shared/brand';
 
 interface VehicleImageProps {
   src: string;
@@ -14,6 +15,7 @@ export const VehicleImage: React.FC<VehicleImageProps> = ({
   className = 'w-full h-full object-cover',
   loading = 'lazy',
 }) => {
+  const resolvedSrc = resolvePublicAssetUrl(src);
   const imgRef = useRef<HTMLImageElement | null>(null);
   const [failed, setFailed] = useState(false);
   const [loaded, setLoaded] = useState(loading === 'eager');
@@ -25,9 +27,9 @@ export const VehicleImage: React.FC<VehicleImageProps> = ({
     } else {
       setLoaded(loading === 'eager');
     }
-  }, [src, loading]);
+  }, [resolvedSrc, loading]);
 
-  if (failed || !src) {
+  if (failed || !resolvedSrc) {
     return (
       <div
         className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#EDF2F7] to-[#DCE4EC] text-[#163A70] ${className}`}
@@ -45,7 +47,7 @@ export const VehicleImage: React.FC<VehicleImageProps> = ({
   return (
     <img
       ref={imgRef}
-      src={src}
+      src={resolvedSrc}
       alt={alt}
       loading={loading}
       decoding={loading === 'eager' ? 'sync' : 'async'}

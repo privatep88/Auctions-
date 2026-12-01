@@ -27,6 +27,7 @@ import {
   selectApplicableFeeRule,
 } from '../shared/money';
 import { t } from '../shared/i18n';
+import { resolvePublicAssetUrl } from '../shared/brand';
 import { LotStatusIndicator } from './StatusIndicator';
 import { VehicleImage } from './VehicleImage';
 
@@ -742,7 +743,7 @@ export const VehicleDetailModal: React.FC = () => {
             <X className="w-6 h-6" />
           </button>
           <img
-            src={activeImg.url}
+            src={resolvePublicAssetUrl(activeImg.url)}
             alt={activeImg.label[lang]}
             className="max-h-[85vh] max-w-[95vw] object-contain rounded-lg"
             referrerPolicy="no-referrer"

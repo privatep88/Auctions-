@@ -1,6 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Download, FileSpreadsheet, Lock, Printer } from 'lucide-react';
-import { exportWorkbookXlsx } from '../shared/xlsxExport';
 import { useAuction } from '../context/AuctionContext';
 import { formatAED } from '../shared/money';
 import { BRAND, resolveBrandContact, resolveBrandName } from '../shared/brand';
@@ -253,7 +252,8 @@ export const ReportsCenterView: React.FC = () => {
   const brandName = resolveBrandName(settings?.platformName);
   const contact = resolveBrandContact(settings);
 
-  const handleExportExcel = () => {
+  const handleExportExcel = async () => {
+    const { exportWorkbookXlsx } = await import('../shared/xlsxExport');
     const wsData: (string | number)[][] = [
       [`${brandName.en} | ${brandName.ar}`],
       [activeMeta[lang]],
