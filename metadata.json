@@ -1,0 +1,8 @@
+{
+  "name": "Remix SAAED Vehicle Auctions | ساعد لمزادات المركبات",
+  "description": "Enterprise digital vehicle auctions platform for SAAED — real-time server-validated bidding, fleet management, financial settlement, and executive intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

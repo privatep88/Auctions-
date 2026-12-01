@@ -1,0 +1,3324 @@
+{
+  "version": 1,
+  "adminPasswordClaimed": false,
+  "users": [
+    {
+      "id": "usr-admin",
+      "fullName": {
+        "ar": "م. خالد المنصوري",
+        "en": "Eng. Khalid Al Mansoori"
+      },
+      "email": "admin@saaed.ae",
+      "phone": "+971501000001",
+      "roles": [
+        "super_admin",
+        "auction_supervisor",
+        "finance_officer"
+      ],
+      "primaryRole": "super_admin",
+      "bidderCode": "ADM-0001",
+      "kycStatus": "verified",
+      "uaePassLinked": true,
+      "mfaEnabled": true,
+      "termsAcceptedAt": "2026-09-01T14:38:46.809Z",
+      "depositFils": 10000000,
+      "creditMultiplier": 10,
+      "favorites": [],
+      "active": true,
+      "createdAt": "2026-08-02T14:38:46.809Z",
+      "savedSearches": [],
+      "notificationPrefs": {
+        "bidAlerts": true,
+        "invoiceAlerts": true,
+        "marketingEmails": false
+      }
+    },
+    {
+      "id": "usr-ops",
+      "fullName": {
+        "ar": "سلطان المهيري",
+        "en": "Sultan Al Muhairi"
+      },
+      "email": "ops@saaed.ae",
+      "phone": "+971501000002",
+      "roles": [
+        "auction_supervisor",
+        "technical_inspector"
+      ],
+      "primaryRole": "auction_supervisor",
+      "bidderCode": "OPS-2040",
+      "kycStatus": "verified",
+      "uaePassLinked": true,
+      "mfaEnabled": true,
+      "termsAcceptedAt": "2026-09-11T14:38:46.809Z",
+      "depositFils": 0,
+      "creditMultiplier": 10,
+      "favorites": [],
+      "active": true,
+      "createdAt": "2026-08-22T14:38:46.809Z",
+      "savedSearches": [],
+      "notificationPrefs": {
+        "bidAlerts": true,
+        "invoiceAlerts": true,
+        "marketingEmails": false
+      }
+    },
+    {
+      "id": "usr-exec",
+      "fullName": {
+        "ar": "د. سيف الظاهري",
+        "en": "Dr. Saif Al Dhaheri"
+      },
+      "email": "executive@saaed.ae",
+      "phone": "+971501000003",
+      "roles": [
+        "executive_readonly"
+      ],
+      "primaryRole": "executive_readonly",
+      "bidderCode": "EXE-0010",
+      "kycStatus": "verified",
+      "uaePassLinked": true,
+      "mfaEnabled": true,
+      "termsAcceptedAt": "2026-09-21T14:38:46.809Z",
+      "depositFils": 0,
+      "creditMultiplier": 10,
+      "favorites": [],
+      "active": true,
+      "createdAt": "2026-09-01T14:38:46.809Z",
+      "savedSearches": [],
+      "notificationPrefs": {
+        "bidAlerts": true,
+        "invoiceAlerts": true,
+        "marketingEmails": false
+      }
+    },
+    {
+      "id": "usr-finance",
+      "fullName": {
+        "ar": "طارق الشامسي",
+        "en": "Tariq Al Shamsi"
+      },
+      "email": "finance@saaed.ae",
+      "phone": "+971501000004",
+      "roles": [
+        "finance_officer"
+      ],
+      "primaryRole": "finance_officer",
+      "bidderCode": "FIN-1020",
+      "kycStatus": "verified",
+      "uaePassLinked": true,
+      "mfaEnabled": true,
+      "termsAcceptedAt": "2026-09-16T14:38:46.809Z",
+      "depositFils": 0,
+      "creditMultiplier": 10,
+      "favorites": [],
+      "active": true,
+      "createdAt": "2026-08-27T14:38:46.809Z",
+      "savedSearches": [],
+      "notificationPrefs": {
+        "bidAlerts": true,
+        "invoiceAlerts": true,
+        "marketingEmails": false
+      }
+    },
+    {
+      "id": "usr-prov-1",
+      "fullName": {
+        "ar": "إدارة أسطول أبوظبي المؤسسي",
+        "en": "Abu Dhabi Institutional Fleet"
+      },
+      "email": "provider1@adfleet.ae",
+      "phone": "+971502000011",
+      "roles": [
+        "service_provider"
+      ],
+      "primaryRole": "service_provider",
+      "bidderCode": "PRV-3101",
+      "providerId": "prov-ad-fleet",
+      "providerName": {
+        "ar": "هيئة أسطول أبوظبي المؤسسي",
+        "en": "Abu Dhabi Institutional Fleet"
+      },
+      "kycStatus": "verified",
+      "uaePassLinked": true,
+      "mfaEnabled": false,
+      "termsAcceptedAt": "2026-10-01T14:38:46.809Z",
+      "depositFils": 0,
+      "creditMultiplier": 10,
+      "favorites": [],
+      "active": true,
+      "createdAt": "2026-09-26T14:38:46.809Z",
+      "savedSearches": [],
+      "notificationPrefs": {
+        "bidAlerts": true,
+        "invoiceAlerts": true,
+        "marketingEmails": false
+      }
+    },
+    {
+      "id": "usr-prov-2",
+      "fullName": {
+        "ar": "الإمارات لحلول النقل التجاري",
+        "en": "Emirates Corporate Mobility"
+      },
+      "email": "provider2@ecm.ae",
+      "phone": "+971502000022",
+      "roles": [
+        "service_provider"
+      ],
+      "primaryRole": "service_provider",
+      "bidderCode": "PRV-3202",
+      "providerId": "prov-ecm",
+      "providerName": {
+        "ar": "الإمارات لحلول النقل التجاري",
+        "en": "Emirates Corporate Mobility"
+      },
+      "kycStatus": "verified",
+      "uaePassLinked": true,
+      "mfaEnabled": false,
+      "termsAcceptedAt": "2026-10-06T14:38:46.809Z",
+      "depositFils": 0,
+      "creditMultiplier": 10,
+      "favorites": [],
+      "active": true,
+      "createdAt": "2026-10-01T14:38:46.809Z",
+      "savedSearches": [],
+      "notificationPrefs": {
+        "bidAlerts": true,
+        "invoiceAlerts": true,
+        "marketingEmails": false
+      }
+    },
+    {
+      "id": "usr-bidder-1",
+      "fullName": {
+        "ar": "راشد النعيمي",
+        "en": "Rashid Al Nuaimi"
+      },
+      "email": "bidder@emiratesmotors.ae",
+      "phone": "+971503000031",
+      "roles": [
+        "verified_bidder"
+      ],
+      "primaryRole": "verified_bidder",
+      "bidderCode": "BID-4821",
+      "kycStatus": "verified",
+      "uaePassLinked": true,
+      "mfaEnabled": false,
+      "termsAcceptedAt": "2026-10-21T14:38:46.809Z",
+      "depositFils": 7700000,
+      "creditMultiplier": 10,
+      "favorites": [
+        "lot-101",
+        "lot-103"
+      ],
+      "active": true,
+      "createdAt": "2026-10-11T14:38:46.809Z",
+      "savedSearches": [],
+      "notificationPrefs": {
+        "bidAlerts": true,
+        "invoiceAlerts": true,
+        "marketingEmails": false
+      },
+      "emirate": "Dubai"
+    },
+    {
+      "id": "usr-bidder-2",
+      "fullName": {
+        "ar": "حمدان الكتبي",
+        "en": "Hamdan Al Ketbi"
+      },
+      "email": "bidder2@gulfauto.ae",
+      "phone": "+971503000032",
+      "roles": [
+        "verified_bidder"
+      ],
+      "primaryRole": "verified_bidder",
+      "bidderCode": "BID-7194",
+      "kycStatus": "verified",
+      "uaePassLinked": true,
+      "mfaEnabled": false,
+      "termsAcceptedAt": "2026-10-31T14:38:46.809Z",
+      "depositFils": 6000000,
+      "creditMultiplier": 10,
+      "favorites": [
+        "lot-102"
+      ],
+      "active": true,
+      "createdAt": "2026-10-16T14:38:46.809Z",
+      "savedSearches": [],
+      "notificationPrefs": {
+        "bidAlerts": true,
+        "invoiceAlerts": true,
+        "marketingEmails": false
+      }
+    },
+    {
+      "id": "usr-reg-1",
+      "fullName": {
+        "ar": "ماجد السويدي",
+        "en": "Majed Al Suwaidi"
+      },
+      "email": "user@example.ae",
+      "phone": "+971504000041",
+      "roles": [
+        "registered_user"
+      ],
+      "primaryRole": "registered_user",
+      "bidderCode": "USR-9012",
+      "kycStatus": "rejected",
+      "uaePassLinked": false,
+      "mfaEnabled": false,
+      "depositFils": 0,
+      "creditMultiplier": 10,
+      "favorites": [
+        "lot-101"
+      ],
+      "active": true,
+      "createdAt": "2026-11-20T14:38:46.809Z",
+      "savedSearches": [],
+      "notificationPrefs": {
+        "bidAlerts": true,
+        "invoiceAlerts": true,
+        "marketingEmails": false
+      },
+      "kycSubmission": {
+        "id": "kyc-1796050633609",
+        "docType": "emirates_id",
+        "docNumberMasked": "**************67-1",
+        "expiryDate": "2029-12-31",
+        "status": "rejected",
+        "notes": "Smoke test",
+        "submittedAt": "2026-11-30T14:57:13.609Z",
+        "rejectionReason": "Smoke test reset",
+        "reviewedAt": "2026-11-30T14:57:13.711Z",
+        "reviewedBy": "Eng. Khalid Al Mansoori"
+      }
+    }
+  ],
+  "roleMatrix": {
+    "guest": [
+      "view_public"
+    ],
+    "registered_user": [
+      "view_public",
+      "manage_favorites"
+    ],
+    "service_provider": [
+      "view_public",
+      "manage_favorites",
+      "submit_vehicle"
+    ],
+    "verified_bidder": [
+      "view_public",
+      "manage_favorites",
+      "place_bid"
+    ],
+    "auction_supervisor": [
+      "view_public",
+      "manage_favorites",
+      "approve_vehicle",
+      "manage_auctions",
+      "approve_results",
+      "export_reports",
+      "view_audit_logs"
+    ],
+    "vehicle_lister": [
+      "view_public",
+      "submit_vehicle",
+      "approve_vehicle"
+    ],
+    "technical_inspector": [
+      "view_public",
+      "approve_vehicle"
+    ],
+    "finance_officer": [
+      "view_public",
+      "manage_finance",
+      "view_executive",
+      "export_reports",
+      "view_audit_logs"
+    ],
+    "customer_service": [
+      "view_public",
+      "view_audit_logs"
+    ],
+    "executive_readonly": [
+      "view_public",
+      "view_executive",
+      "export_reports"
+    ],
+    "super_admin": [
+      "view_public",
+      "manage_favorites",
+      "place_bid",
+      "submit_vehicle",
+      "approve_vehicle",
+      "manage_auctions",
+      "approve_results",
+      "manage_finance",
+      "view_executive",
+      "export_reports",
+      "manage_users",
+      "manage_settings",
+      "view_audit_logs"
+    ]
+  },
+  "categories": [
+    {
+      "id": "cat-saloon",
+      "slug": "saloon",
+      "name": {
+        "ar": "سيارات الصالون",
+        "en": "Sedans & Saloons"
+      },
+      "description": {
+        "ar": "مركبات الصالون التنفيذية والعائلية المفحوصة",
+        "en": "Inspected executive and family sedans"
+      },
+      "imageUrl": "/src/assets/images/vehicle_sedan_executive_1795353606069.jpg",
+      "sortOrder": 1,
+      "active": true
+    },
+    {
+      "id": "cat-suv",
+      "slug": "suv",
+      "name": {
+        "ar": "سيارات الدفع الرباعي",
+        "en": "SUVs & 4x4"
+      },
+      "description": {
+        "ar": "مركبات الدفع الرباعي واللاندكروزر والباترول",
+        "en": "Full-size 4x4 and flagship utility vehicles"
+      },
+      "imageUrl": "/src/assets/images/vehicle_suv_patrol_1795353606593.jpg",
+      "sortOrder": 2,
+      "active": true
+    },
+    {
+      "id": "cat-luxury",
+      "slug": "luxury",
+      "name": {
+        "ar": "المركبات الفاخرة",
+        "en": "Luxury & Prestige"
+      },
+      "description": {
+        "ar": "فئة النخبة والمركبات الرياضية الفاخرة",
+        "en": "Flagship luxury and grand tourer vehicles"
+      },
+      "imageUrl": "/src/assets/images/vehicle_luxury_coupe_1795353605491.jpg",
+      "sortOrder": 3,
+      "active": true
+    },
+    {
+      "id": "cat-commercial",
+      "slug": "commercial",
+      "name": {
+        "ar": "المركبات التجارية",
+        "en": "Commercial Fleet"
+      },
+      "description": {
+        "ar": "مركبات الأعمال واللوجستيات والأساطيل",
+        "en": "Corporate utility and logistics fleets"
+      },
+      "imageUrl": "/src/assets/images/vehicle_commercial_fleet_1795353606561.jpg",
+      "sortOrder": 4,
+      "active": true
+    },
+    {
+      "id": "cat-government",
+      "slug": "government",
+      "name": {
+        "ar": "مركبات الجهات الحكومية",
+        "en": "Government Fleet"
+      },
+      "description": {
+        "ar": "مركبات رسمية محالة من الجهات الحكومية",
+        "en": "Decommissioned government and institutional fleet"
+      },
+      "imageUrl": "/src/assets/images/vehicle_sedan_executive_1795353606069.jpg",
+      "sortOrder": 5,
+      "active": true
+    },
+    {
+      "id": "cat-trucks",
+      "slug": "trucks",
+      "name": {
+        "ar": "الشاحنات",
+        "en": "Heavy Trucks"
+      },
+      "description": {
+        "ar": "شاحنات النقل الثقيل والسطحات",
+        "en": "Heavy-duty haulage and recovery trucks"
+      },
+      "imageUrl": "/src/assets/images/vehicle_commercial_fleet_1795353606561.jpg",
+      "sortOrder": 6,
+      "active": true
+    },
+    {
+      "id": "cat-buses",
+      "slug": "buses",
+      "name": {
+        "ar": "الحافلات",
+        "en": "Buses & Coaches"
+      },
+      "description": {
+        "ar": "حافلات النقل المؤسسي والركاب",
+        "en": "Institutional transport coaches and minibuses"
+      },
+      "imageUrl": "/src/assets/images/vehicle_commercial_fleet_1795353606561.jpg",
+      "sortOrder": 7,
+      "active": true
+    },
+    {
+      "id": "cat-motorcycles",
+      "slug": "motorcycles",
+      "name": {
+        "ar": "الدراجات النارية",
+        "en": "Motorcycles"
+      },
+      "description": {
+        "ar": "الدراجات النارية والمركبات الترفيهية",
+        "en": "Two-wheelers and patrol motorcycles"
+      },
+      "imageUrl": "/src/assets/images/vehicle_luxury_coupe_1795353605491.jpg",
+      "sortOrder": 8,
+      "active": true
+    },
+    {
+      "id": "cat-damaged",
+      "slug": "damaged",
+      "name": {
+        "ar": "المركبات المتضررة",
+        "en": "Salvage & Damaged"
+      },
+      "description": {
+        "ar": "مركبات التأمين والحوادث المفصح عن أضرارها",
+        "en": "Insurance salvage vehicles with full damage disclosure"
+      },
+      "imageUrl": "/src/assets/images/vehicle_suv_patrol_1795353606593.jpg",
+      "sortOrder": 9,
+      "active": true
+    },
+    {
+      "id": "cat-other",
+      "slug": "other",
+      "name": {
+        "ar": "المركبات الأخرى",
+        "en": "Machinery & Other"
+      },
+      "description": {
+        "ar": "معدات وآليات تخصصية ومقطورات",
+        "en": "Specialized equipment, trailers, and utility assets"
+      },
+      "imageUrl": "/src/assets/images/vehicle_commercial_fleet_1795353606561.jpg",
+      "sortOrder": 10,
+      "active": true
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "veh-101",
+      "lotNumber": "SAA-2026-101",
+      "vin": "JTMHY7AJ9R4128491",
+      "categorySlug": "suv",
+      "make": "Toyota",
+      "model": "Land Cruiser 300 GXR Twin-Turbo",
+      "year": 2024,
+      "color": {
+        "ar": "أبيض لؤلؤي",
+        "en": "Pearl White"
+      },
+      "fuelType": {
+        "ar": "بنزين",
+        "en": "Petrol"
+      },
+      "transmission": {
+        "ar": "أوتوماتيك 10 سرعات",
+        "en": "10-Speed Automatic"
+      },
+      "odometerKm": 28450,
+      "emirate": {
+        "ar": "أبوظبي",
+        "en": "Abu Dhabi"
+      },
+      "yardLocation": {
+        "ar": "ساحة ساعد الرئيسية — مصفح M14",
+        "en": "SAAED Central Yard — Mussafah M14"
+      },
+      "providerId": "prov-ad-fleet",
+      "providerName": {
+        "ar": "هيئة أسطول أبوظبي المؤسسي",
+        "en": "Abu Dhabi Institutional Fleet"
+      },
+      "lifecycleStage": "live",
+      "estimatedValueFils": 28500000,
+      "startingPriceFils": 21500000,
+      "reservePriceFils": 25500000,
+      "buyNowPriceFils": 31000000,
+      "buyNowEnabled": true,
+      "media": [
+        {
+          "id": "m101-1",
+          "url": "/src/assets/images/vehicle_suv_patrol_1795353606593.jpg",
+          "angle": "front",
+          "label": {
+            "ar": "الواجهة الأمامية 3/4",
+            "en": "Front 3/4 Exterior"
+          },
+          "isPrimary": true
+        },
+        {
+          "id": "m101-2",
+          "url": "/src/assets/images/vehicle_interior_cabin_1795353606434.jpg",
+          "angle": "interior",
+          "label": {
+            "ar": "المقصورة الداخلية والعداد",
+            "en": "Interior Cabin & Cluster"
+          }
+        },
+        {
+          "id": "m101-3",
+          "url": "/src/assets/images/hero_saaed_auction_yard_1795353606339.jpg",
+          "angle": "side_left",
+          "label": {
+            "ar": "موقع المركبة في ساحة المزاد",
+            "en": "Auction Yard Bay View"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "d101-1",
+          "title": {
+            "ar": "تقرير الفحص الفني الشامل (220 نقطة)",
+            "en": "Comprehensive 220-Point Technical Report"
+          },
+          "type": "PDF",
+          "verified": true
+        },
+        {
+          "id": "d101-2",
+          "title": {
+            "ar": "شهادة خلو حوادث وهيكل سليم",
+            "en": "Clean Chassis & Structure Certificate"
+          },
+          "type": "PDF",
+          "verified": true
+        }
+      ],
+      "inspection": {
+        "inspectorName": "Sultan Al Muhairi (Certified #IN-402)",
+        "inspectedAt": "2026-11-27T14:38:46.809Z",
+        "overallGrade": "A",
+        "drivable": true,
+        "engineStatus": {
+          "ar": "ممتاز — اختبار ضغط 100%",
+          "en": "Excellent — 100% Compression Pass"
+        },
+        "transmissionStatus": {
+          "ar": "سليم — تبديل سلس دون ملاحظات",
+          "en": "Nominal — Smooth Shifts"
+        },
+        "chassisStatus": {
+          "ar": "سليم بالكامل — بدون لحام أو تعديل",
+          "en": "Original — Zero Structural Repair"
+        },
+        "bodyCondition": {
+          "ar": "طلاء الوكالة بالكامل",
+          "en": "100% Original Factory Paint"
+        },
+        "keysCount": 2,
+        "tiresCondition": {
+          "ar": "جديدة 85% — إنتاج 2025",
+          "en": "85% Tread — 2025 Production"
+        },
+        "damages": [
+          {
+            "area": {
+              "ar": "المصد الأمامي السفلي",
+              "en": "Lower Front Bumper"
+            },
+            "severity": "minor",
+            "notes": {
+              "ar": "خدش سطحي طفيف غير مؤثر",
+              "en": "Minor hairline surface scuff"
+            }
+          }
+        ],
+        "notes": {
+          "ar": "مركبة أسطول تنفيذي بصيانة دورية منتظمة لدى الوكيل الرسمي.",
+          "en": "Executive fleet vehicle with complete dealer service history."
+        },
+        "reportCode": "INSP-SAA-2026-101",
+        "has360Media": false
+      },
+      "lifecycle": [
+        {
+          "id": "lc-101-1",
+          "stage": "submitted",
+          "label": {
+            "ar": "تقديم طلب الإدراج",
+            "en": "Listing Submitted"
+          },
+          "actorName": "Abu Dhabi Institutional Fleet",
+          "actorRole": "service_provider",
+          "timestamp": "2026-11-24T14:38:46.809Z"
+        },
+        {
+          "id": "lc-101-2",
+          "stage": "approved",
+          "label": {
+            "ar": "اكتمال الفحص واعتماد المركبة",
+            "en": "Inspection Passed & Approved"
+          },
+          "actorName": "Sultan Al Muhairi",
+          "actorRole": "auction_supervisor",
+          "timestamp": "2026-11-27T14:38:46.809Z"
+        },
+        {
+          "id": "lc-101-3",
+          "stage": "live",
+          "label": {
+            "ar": "فتح المزايدة المباشرة",
+            "en": "Live Bidding Opened"
+          },
+          "actorName": "Eng. Khalid Al Mansoori",
+          "actorRole": "super_admin",
+          "timestamp": "2026-11-30T08:38:46.809Z"
+        }
+      ],
+      "createdAt": "2026-11-24T14:38:46.809Z",
+      "updatedAt": "2026-11-30T13:38:46.809Z",
+      "originCountry": {
+        "ar": "اليابان",
+        "en": "Japan"
+      },
+      "bodyType": {
+        "ar": "دفع رباعي SUV",
+        "en": "Full-Size SUV"
+      },
+      "interiorColor": {
+        "ar": "بيج جلد فاخر",
+        "en": "Beige Leather"
+      },
+      "engineCapacity": "3.5L Twin-Turbo V6",
+      "cylinders": 6,
+      "doorsCount": 5,
+      "seatsCount": 7,
+      "gccSpecs": true,
+      "inspectionHours": {
+        "ar": "الاثنين - السبت: 8:30 صباحاً – 5:30 مساءً",
+        "en": "Mon - Sat: 8:30 AM – 5:30 PM"
+      },
+      "mapsUrl": "https://maps.google.com/?q=Mussafah+M14+Abu+Dhabi",
+      "accessInstructions": {
+        "ar": "يرجى إبراز بطاقة الهوية ورقم اللوت عند بوابة الاستقبال (المنطقة B).",
+        "en": "Present Emirates ID & Lot number at Gate Reception (Zone B)."
+      }
+    },
+    {
+      "id": "veh-102",
+      "lotNumber": "SAA-2026-102",
+      "vin": "W1K6G6DB1PA209412",
+      "categorySlug": "saloon",
+      "make": "Mercedes-Benz",
+      "model": "S 500 4MATIC Executive Long",
+      "year": 2023,
+      "color": {
+        "ar": "فضي معدني",
+        "en": "High-Tech Silver"
+      },
+      "fuelType": {
+        "ar": "هجين خفيف بنزين",
+        "en": "Mild Hybrid Petrol"
+      },
+      "transmission": {
+        "ar": "أوتوماتيك 9G-TRONIC",
+        "en": "9G-TRONIC Automatic"
+      },
+      "odometerKm": 34200,
+      "emirate": {
+        "ar": "دبي",
+        "en": "Dubai"
+      },
+      "yardLocation": {
+        "ar": "مركز ساعد دبي — جبل علي اللوجستي",
+        "en": "SAAED Dubai Hub — Jebel Ali Logistics"
+      },
+      "providerId": "prov-ecm",
+      "providerName": {
+        "ar": "الإمارات لحلول النقل التجاري",
+        "en": "Emirates Corporate Mobility"
+      },
+      "lifecycleStage": "ended",
+      "estimatedValueFils": 37500000,
+      "startingPriceFils": 29500000,
+      "reservePriceFils": 34000000,
+      "buyNowPriceFils": 40500000,
+      "buyNowEnabled": true,
+      "media": [
+        {
+          "id": "m102-1",
+          "url": "/src/assets/images/vehicle_sedan_executive_1795353606069.jpg",
+          "angle": "front",
+          "label": {
+            "ar": "الواجهة الأمامية",
+            "en": "Front Exterior"
+          },
+          "isPrimary": true
+        },
+        {
+          "id": "m102-2",
+          "url": "/src/assets/images/vehicle_interior_cabin_1795353606434.jpg",
+          "angle": "interior",
+          "label": {
+            "ar": "مقصورة القيادة الفاخرة",
+            "en": "Executive Interior Cabin"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "d102-1",
+          "title": {
+            "ar": "تقرير الفحص الفني المعتمد",
+            "en": "Certified Technical Inspection Report"
+          },
+          "type": "PDF",
+          "verified": true
+        },
+        {
+          "id": "d102-2",
+          "title": {
+            "ar": "سجل صيانة الوكيل المعتمد",
+            "en": "Authorized Dealer Service History"
+          },
+          "type": "PDF",
+          "verified": true
+        }
+      ],
+      "inspection": {
+        "inspectorName": "Sultan Al Muhairi (Certified #IN-402)",
+        "inspectedAt": "2026-11-26T14:38:46.809Z",
+        "overallGrade": "A",
+        "drivable": true,
+        "engineStatus": {
+          "ar": "ممتاز — فحص إلكتروني خالٍ من الأعطال",
+          "en": "Excellent — Zero OBD Faults"
+        },
+        "transmissionStatus": {
+          "ar": "ممتاز",
+          "en": "Excellent"
+        },
+        "chassisStatus": {
+          "ar": "سليم بالكامل",
+          "en": "Original Intact Chassis"
+        },
+        "bodyCondition": {
+          "ar": "طلاء أصلي عدا رش تجميلي للرفرف الخلفي الأيمن",
+          "en": "Factory paint except cosmetic blend on rear right fender"
+        },
+        "keysCount": 2,
+        "tiresCondition": {
+          "ar": "ممتازة 80% — Pirelli RunFlat",
+          "en": "80% Tread — Pirelli RunFlat"
+        },
+        "damages": [],
+        "notes": {
+          "ar": "مواصفات خليجية GCC، باقة كبار الشخصيات الخلفية.",
+          "en": "GCC Specs, Rear Executive Lounge Package."
+        },
+        "reportCode": "INSP-SAA-2026-102",
+        "has360Media": false
+      },
+      "lifecycle": [
+        {
+          "id": "lc-102-1",
+          "stage": "submitted",
+          "label": {
+            "ar": "تقديم طلب الإدراج",
+            "en": "Listing Submitted"
+          },
+          "actorName": "Emirates Corporate Mobility",
+          "actorRole": "service_provider",
+          "timestamp": "2026-11-23T14:38:46.809Z"
+        },
+        {
+          "id": "lc-102-2",
+          "stage": "approved",
+          "label": {
+            "ar": "اعتماد الإدراج",
+            "en": "Approved for Auction"
+          },
+          "actorName": "Sultan Al Muhairi",
+          "actorRole": "auction_supervisor",
+          "timestamp": "2026-11-26T14:38:46.809Z"
+        },
+        {
+          "id": "lc-102-3",
+          "stage": "live",
+          "label": {
+            "ar": "مباشر في القاعة الرقمية",
+            "en": "Live in Auction Hall"
+          },
+          "actorName": "Eng. Khalid Al Mansoori",
+          "actorRole": "super_admin",
+          "timestamp": "2026-11-30T09:38:46.809Z"
+        }
+      ],
+      "createdAt": "2026-11-23T14:38:46.809Z",
+      "updatedAt": "2026-11-30T14:43:16.895Z",
+      "originCountry": {
+        "ar": "ألمانيا",
+        "en": "Germany"
+      },
+      "bodyType": {
+        "ar": "سيدان تنفيذية",
+        "en": "Executive Sedan"
+      },
+      "interiorColor": {
+        "ar": "أسود نابا",
+        "en": "Black Nappa Leather"
+      },
+      "engineCapacity": "3.0L Inline-6 Turbo",
+      "cylinders": 6,
+      "doorsCount": 4,
+      "seatsCount": 5,
+      "gccSpecs": true,
+      "inspectionHours": {
+        "ar": "الاثنين - السبت: 9:00 صباحاً – 6:00 مساءً",
+        "en": "Mon - Sat: 9:00 AM – 6:00 PM"
+      },
+      "mapsUrl": "https://maps.google.com/?q=Jebel+Ali+Logistics+Dubai",
+      "accessInstructions": {
+        "ar": "معاينة داخلية متاحة بمرافقة مسؤول الساحة في المسار A2.",
+        "en": "Guided yard inspection available in Lane A2."
+      }
+    },
+    {
+      "id": "veh-103",
+      "lotNumber": "SAA-2026-103",
+      "vin": "SCBCR2ZG6PC091844",
+      "categorySlug": "luxury",
+      "make": "Bentley",
+      "model": "Continental GT V8 Mulliner",
+      "year": 2023,
+      "color": {
+        "ar": "أزرق ليلي ملكي",
+        "en": "Midnight Sapphire Blue"
+      },
+      "fuelType": {
+        "ar": "بنزين V8 توين تيربو",
+        "en": "V8 Twin-Turbo Petrol"
+      },
+      "transmission": {
+        "ar": "أوتوماتيك 8 سرعات DCT",
+        "en": "8-Speed Dual-Clutch"
+      },
+      "odometerKm": 14900,
+      "emirate": {
+        "ar": "أبوظبي",
+        "en": "Abu Dhabi"
+      },
+      "yardLocation": {
+        "ar": "جناح النخبة — ساحة ساعد الرئيسية",
+        "en": "Prestige Pavilion — SAAED HQ"
+      },
+      "providerId": "prov-ecm",
+      "providerName": {
+        "ar": "الإمارات لحلول النقل التجاري",
+        "en": "Emirates Corporate Mobility"
+      },
+      "lifecycleStage": "live",
+      "estimatedValueFils": 72000000,
+      "startingPriceFils": 56000000,
+      "reservePriceFils": 64000000,
+      "buyNowEnabled": false,
+      "media": [
+        {
+          "id": "m103-1",
+          "url": "/src/assets/images/vehicle_luxury_coupe_1795353605491.jpg",
+          "angle": "front",
+          "label": {
+            "ar": "الزاوية الأمامية الفاخرة",
+            "en": "Front 3/4 Prestige Angle"
+          },
+          "isPrimary": true
+        },
+        {
+          "id": "m103-2",
+          "url": "/src/assets/images/vehicle_interior_cabin_1795353606434.jpg",
+          "angle": "interior",
+          "label": {
+            "ar": "المقصورة الجلدية الفاخرة",
+            "en": "Handcrafted Leather Cabin"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "d103-1",
+          "title": {
+            "ar": "تقرير الفحص المعتمد للمركبات الفاخرة",
+            "en": "Prestige Technical Inspection Certificate"
+          },
+          "type": "PDF",
+          "verified": true
+        }
+      ],
+      "inspection": {
+        "inspectorName": "Sultan Al Muhairi (Certified #IN-402)",
+        "inspectedAt": "2026-11-28T14:38:46.809Z",
+        "overallGrade": "A",
+        "drivable": true,
+        "engineStatus": {
+          "ar": "ممتاز — أداء قياسي",
+          "en": "Mint — Benchmark Performance"
+        },
+        "transmissionStatus": {
+          "ar": "ممتاز",
+          "en": "Mint"
+        },
+        "chassisStatus": {
+          "ar": "سليم 100%",
+          "en": "100% Original"
+        },
+        "bodyCondition": {
+          "ar": "حماية طلاء PPF كاملة منذ الشراء",
+          "en": "Full-Body PPF Protected Since Delivery"
+        },
+        "keysCount": 2,
+        "tiresCondition": {
+          "ar": "90% — مواصفات المصنع",
+          "en": "90% — OEM Spec"
+        },
+        "damages": [],
+        "notes": {
+          "ar": "حالة شبه جديدة مع ضمان الوكيل الساري.",
+          "en": "Collector condition with active regional warranty."
+        },
+        "reportCode": "INSP-SAA-2026-103",
+        "has360Media": false
+      },
+      "lifecycle": [
+        {
+          "id": "lc-103-1",
+          "stage": "submitted",
+          "label": {
+            "ar": "تقديم الطلب",
+            "en": "Submitted"
+          },
+          "actorName": "Emirates Corporate Mobility",
+          "actorRole": "service_provider",
+          "timestamp": "2026-11-25T14:38:46.809Z"
+        },
+        {
+          "id": "lc-103-2",
+          "stage": "approved",
+          "label": {
+            "ar": "معتمد للإدراج في مزاد النخبة",
+            "en": "Approved for Prestige Auction"
+          },
+          "actorName": "Sultan Al Muhairi",
+          "actorRole": "auction_supervisor",
+          "timestamp": "2026-11-28T14:38:46.809Z"
+        },
+        {
+          "id": "lc-103-3",
+          "stage": "live",
+          "label": {
+            "ar": "بدء المزايدة المباشرة",
+            "en": "Live Bidding Started"
+          },
+          "actorName": "Eng. Khalid Al Mansoori",
+          "actorRole": "super_admin",
+          "timestamp": "2026-11-30T10:38:46.809Z"
+        }
+      ],
+      "createdAt": "2026-11-25T14:38:46.809Z",
+      "updatedAt": "2026-11-30T14:23:46.809Z"
+    },
+    {
+      "id": "veh-104",
+      "lotNumber": "SAA-2026-104",
+      "vin": "1FVACWFC8NHNL4821",
+      "categorySlug": "trucks",
+      "make": "Freightliner",
+      "model": "M2 106 Heavy Flatbed Recovery",
+      "year": 2022,
+      "color": {
+        "ar": "أبيض صناعي",
+        "en": "Fleet White"
+      },
+      "fuelType": {
+        "ar": "ديزل",
+        "en": "Diesel"
+      },
+      "transmission": {
+        "ar": "أوتوماتيك Allison Heavy Duty",
+        "en": "Allison Heavy-Duty Auto"
+      },
+      "odometerKm": 91300,
+      "emirate": {
+        "ar": "الشارقة",
+        "en": "Sharjah"
+      },
+      "yardLocation": {
+        "ar": "ساحة الآليات الثقيلة — المنطقة الصناعية",
+        "en": "Heavy Fleet Yard — Industrial Zone"
+      },
+      "providerId": "prov-ad-fleet",
+      "providerName": {
+        "ar": "هيئة أسطول أبوظبي المؤسسي",
+        "en": "Abu Dhabi Institutional Fleet"
+      },
+      "lifecycleStage": "live",
+      "estimatedValueFils": 19500000,
+      "startingPriceFils": 13500000,
+      "reservePriceFils": 16500000,
+      "buyNowEnabled": false,
+      "media": [
+        {
+          "id": "m104-1",
+          "url": "/src/assets/images/vehicle_commercial_fleet_1795353606561.jpg",
+          "angle": "front",
+          "label": {
+            "ar": "الواجهة والمنصة الخلفية",
+            "en": "Cab & Flatbed Profile"
+          },
+          "isPrimary": true
+        },
+        {
+          "id": "m104-2",
+          "url": "/src/assets/images/hero_saaed_auction_yard_1795353606339.jpg",
+          "angle": "side_right",
+          "label": {
+            "ar": "ساحة الأسطول التجاري",
+            "en": "Commercial Fleet Yard"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "d104-1",
+          "title": {
+            "ar": "تقرير فحص الآليات الثقيلة والهيدروليك",
+            "en": "Heavy Vehicle & Hydraulics Inspection"
+          },
+          "type": "PDF",
+          "verified": true
+        }
+      ],
+      "inspection": {
+        "inspectorName": "Sultan Al Muhairi (Certified #IN-402)",
+        "inspectedAt": "2026-11-25T14:38:46.809Z",
+        "overallGrade": "B",
+        "drivable": true,
+        "engineStatus": {
+          "ar": "جيد جداً — جاهز للتشغيل الفوري",
+          "en": "Very Good — Operational Ready"
+        },
+        "transmissionStatus": {
+          "ar": "جيد جداً",
+          "en": "Very Good"
+        },
+        "chassisStatus": {
+          "ar": "سليم ومقوى للأحمال",
+          "en": "Intact Heavy-Duty Frame"
+        },
+        "bodyCondition": {
+          "ar": "خدوش استخدام تجاري طبيعية على السطح الخلفي",
+          "en": "Normal commercial deck wear"
+        },
+        "keysCount": 2,
+        "tiresCondition": {
+          "ar": "جيدة 70% — 6 إطارات متجانسة",
+          "en": "70% — Matched 6-Tire Set"
+        },
+        "damages": [
+          {
+            "area": {
+              "ar": "المنصة المعدنية الخلفية",
+              "en": "Rear Steel Deck"
+            },
+            "severity": "minor",
+            "notes": {
+              "ar": "احتكاك سطحي من عمليات التحميل",
+              "en": "Surface loading abrasion"
+            }
+          }
+        ],
+        "notes": {
+          "ar": "خضعت لصيانة وقائية شاملة قبل التوريد للساحة.",
+          "en": "Preventive maintenance completed prior to yard intake."
+        },
+        "reportCode": "INSP-SAA-2026-104",
+        "has360Media": false
+      },
+      "lifecycle": [
+        {
+          "id": "lc-104-1",
+          "stage": "submitted",
+          "label": {
+            "ar": "تسجيل المركبة",
+            "en": "Registered"
+          },
+          "actorName": "Abu Dhabi Institutional Fleet",
+          "actorRole": "service_provider",
+          "timestamp": "2026-11-22T14:38:46.809Z"
+        },
+        {
+          "id": "lc-104-2",
+          "stage": "approved",
+          "label": {
+            "ar": "اعتماد فني",
+            "en": "Technically Approved"
+          },
+          "actorName": "Sultan Al Muhairi",
+          "actorRole": "auction_supervisor",
+          "timestamp": "2026-11-25T14:38:46.809Z"
+        },
+        {
+          "id": "lc-104-3",
+          "stage": "live",
+          "label": {
+            "ar": "معروض للمزايدة المباشرة",
+            "en": "Live Auction Active"
+          },
+          "actorName": "Eng. Khalid Al Mansoori",
+          "actorRole": "super_admin",
+          "timestamp": "2026-11-30T11:38:46.809Z"
+        }
+      ],
+      "createdAt": "2026-11-22T14:38:46.809Z",
+      "updatedAt": "2026-11-30T14:28:46.809Z"
+    },
+    {
+      "id": "veh-105",
+      "lotNumber": "SAA-2026-105",
+      "vin": "JN8AY2NY9P9401182",
+      "categorySlug": "government",
+      "make": "Nissan",
+      "model": "Patrol Platinum V8 Official Fleet",
+      "year": 2023,
+      "color": {
+        "ar": "أبيض رسمي",
+        "en": "Official White"
+      },
+      "fuelType": {
+        "ar": "بنزين V8",
+        "en": "V8 Petrol"
+      },
+      "transmission": {
+        "ar": "أوتوماتيك 7 سرعات",
+        "en": "7-Speed Automatic"
+      },
+      "odometerKm": 52800,
+      "emirate": {
+        "ar": "أبوظبي",
+        "en": "Abu Dhabi"
+      },
+      "yardLocation": {
+        "ar": "ساحة مزادات الجهات الحكومية — أبوظبي",
+        "en": "Government Fleet Yard — Abu Dhabi"
+      },
+      "providerId": "prov-ad-fleet",
+      "providerName": {
+        "ar": "هيئة أسطول أبوظبي المؤسسي",
+        "en": "Abu Dhabi Institutional Fleet"
+      },
+      "lifecycleStage": "scheduled",
+      "estimatedValueFils": 23000000,
+      "startingPriceFils": 17500000,
+      "reservePriceFils": 20500000,
+      "buyNowEnabled": false,
+      "media": [
+        {
+          "id": "m105-1",
+          "url": "/src/assets/images/vehicle_suv_patrol_1795353606593.jpg",
+          "angle": "front",
+          "label": {
+            "ar": "صورة المركبة الرسمية",
+            "en": "Official Fleet Front View"
+          },
+          "isPrimary": true
+        },
+        {
+          "id": "m105-2",
+          "url": "/src/assets/images/vehicle_interior_cabin_1795353606434.jpg",
+          "angle": "interior",
+          "label": {
+            "ar": "المقصورة الداخلية",
+            "en": "Interior View"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "d105-1",
+          "title": {
+            "ar": "خطاب إحالة الأسطول الحكومي",
+            "en": "Government Fleet Disposal Certificate"
+          },
+          "type": "PDF",
+          "verified": true
+        }
+      ],
+      "inspection": {
+        "inspectorName": "Sultan Al Muhairi (Certified #IN-402)",
+        "inspectedAt": "2026-11-29T14:38:46.809Z",
+        "overallGrade": "B",
+        "drivable": true,
+        "engineStatus": {
+          "ar": "جيد جداً",
+          "en": "Very Good"
+        },
+        "transmissionStatus": {
+          "ar": "جيد جداً",
+          "en": "Very Good"
+        },
+        "chassisStatus": {
+          "ar": "سليم",
+          "en": "Clean"
+        },
+        "bodyCondition": {
+          "ar": "ممتاز مع آثار إزالة ملصقات الأسطول",
+          "en": "Clean with minor decal removal marks"
+        },
+        "keysCount": 2,
+        "tiresCondition": {
+          "ar": "75%",
+          "en": "75%"
+        },
+        "damages": [],
+        "notes": {
+          "ar": "تقبل المزايدة المسبقة قبل انطلاق المزاد الحكومي.",
+          "en": "Pre-bidding enabled prior to official Government Fleet Auction launch."
+        },
+        "reportCode": "INSP-SAA-2026-105",
+        "has360Media": false
+      },
+      "lifecycle": [
+        {
+          "id": "lc-105-1",
+          "stage": "submitted",
+          "label": {
+            "ar": "إحالة من الجهة الحكومية",
+            "en": "Government Fleet Transfer"
+          },
+          "actorName": "Abu Dhabi Institutional Fleet",
+          "actorRole": "service_provider",
+          "timestamp": "2026-11-26T14:38:46.809Z"
+        },
+        {
+          "id": "lc-105-2",
+          "stage": "scheduled",
+          "label": {
+            "ar": "مجدول في المزاد القادم",
+            "en": "Scheduled for Upcoming Auction"
+          },
+          "actorName": "Sultan Al Muhairi",
+          "actorRole": "auction_supervisor",
+          "timestamp": "2026-11-29T14:38:46.809Z"
+        }
+      ],
+      "createdAt": "2026-11-26T14:38:46.809Z",
+      "updatedAt": "2026-11-29T14:38:46.809Z"
+    },
+    {
+      "id": "veh-106",
+      "lotNumber": "SAA-2026-106",
+      "vin": "W1KZF8DB2NA054911",
+      "categorySlug": "damaged",
+      "make": "Mercedes-Benz",
+      "model": "E 350 AMG Line (Insurance Recovery)",
+      "year": 2022,
+      "color": {
+        "ar": "فضي معدني",
+        "en": "Iridium Silver"
+      },
+      "fuelType": {
+        "ar": "بنزين",
+        "en": "Petrol"
+      },
+      "transmission": {
+        "ar": "أوتوماتيك",
+        "en": "Automatic"
+      },
+      "odometerKm": 44100,
+      "emirate": {
+        "ar": "العين",
+        "en": "Al Ain"
+      },
+      "yardLocation": {
+        "ar": "ساحة ساعد العين — القطاع الصناعي",
+        "en": "SAAED Al Ain Yard — Industrial Sector"
+      },
+      "providerId": "prov-ecm",
+      "providerName": {
+        "ar": "الإمارات لحلول النقل التجاري",
+        "en": "Emirates Corporate Mobility"
+      },
+      "lifecycleStage": "ended",
+      "estimatedValueFils": 14500000,
+      "startingPriceFils": 7500000,
+      "reservePriceFils": 11000000,
+      "buyNowEnabled": false,
+      "media": [
+        {
+          "id": "m106-1",
+          "url": "/src/assets/images/vehicle_sedan_executive_1795353606069.jpg",
+          "angle": "front",
+          "label": {
+            "ar": "المركبة في ساحة المعاينة",
+            "en": "Inspection Bay Exterior"
+          },
+          "isPrimary": true
+        },
+        {
+          "id": "m106-2",
+          "url": "/src/assets/images/vehicle_interior_cabin_1795353606434.jpg",
+          "angle": "interior",
+          "label": {
+            "ar": "فحص الوسائد والمقصورة",
+            "en": "Cabin & Airbags Check"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "d106-1",
+          "title": {
+            "ar": "تقرير الإفصاح عن الأضرار التأمينية",
+            "en": "Insurance Damage Disclosure Report"
+          },
+          "type": "PDF",
+          "verified": true
+        }
+      ],
+      "inspection": {
+        "inspectorName": "Sultan Al Muhairi (Certified #IN-402)",
+        "inspectedAt": "2026-11-18T14:38:46.809Z",
+        "overallGrade": "C",
+        "drivable": true,
+        "engineStatus": {
+          "ar": "يعمل بحالة جيدة",
+          "en": "Starts & Runs Properly"
+        },
+        "transmissionStatus": {
+          "ar": "سليم",
+          "en": "Intact"
+        },
+        "chassisStatus": {
+          "ar": "يتطلب فحص استقامة أمامي أيمن",
+          "en": "Front-right alignment inspection advised"
+        },
+        "bodyCondition": {
+          "ar": "تضرر بالرفرف والمصباح الأمامي الأيمن",
+          "en": "Right front fender and headlamp impact"
+        },
+        "keysCount": 1,
+        "tiresCondition": {
+          "ar": "65%",
+          "en": "65%"
+        },
+        "damages": [
+          {
+            "area": {
+              "ar": "الرفرف الأمامي الأيمن",
+              "en": "Front Right Fender"
+            },
+            "severity": "moderate",
+            "notes": {
+              "ar": "يحتاج استبدال وطلاء",
+              "en": "Replacement and paint required"
+            }
+          },
+          {
+            "area": {
+              "ar": "المصباح الأمامي الأيمن",
+              "en": "Front Right Headlamp"
+            },
+            "severity": "major",
+            "notes": {
+              "ar": "مكسور — يحتاج وحدة LED أصلية",
+              "en": "Cracked — OEM LED assembly needed"
+            }
+          }
+        ],
+        "notes": {
+          "ar": "تُباع المركبة كما هي مع الإفصاح الكامل عن حالة الحادث.",
+          "en": "Sold as-is with full transparent insurance damage disclosure."
+        },
+        "reportCode": "INSP-SAA-2026-106",
+        "has360Media": false
+      },
+      "lifecycle": [
+        {
+          "id": "lc-106-1",
+          "stage": "submitted",
+          "label": {
+            "ar": "تقديم الطلب",
+            "en": "Submitted"
+          },
+          "actorName": "Emirates Corporate Mobility",
+          "actorRole": "service_provider",
+          "timestamp": "2026-11-16T14:38:46.809Z"
+        },
+        {
+          "id": "lc-106-2",
+          "stage": "ended",
+          "label": {
+            "ar": "إغلاق المزاد — بانتظار اعتماد البيع",
+            "en": "Auction Ended — Pending Sale Approval"
+          },
+          "actorName": "System Auction Engine",
+          "actorRole": "super_admin",
+          "timestamp": "2026-11-30T10:38:46.809Z"
+        }
+      ],
+      "createdAt": "2026-11-16T14:38:46.809Z",
+      "updatedAt": "2026-11-30T10:38:46.809Z"
+    },
+    {
+      "id": "veh-091",
+      "lotNumber": "SAA-2026-091",
+      "vin": "JTJBM7FX2P5319201",
+      "categorySlug": "suv",
+      "make": "Lexus",
+      "model": "LX 600 VIP 4-Seater",
+      "year": 2024,
+      "color": {
+        "ar": "أبيض لؤلؤي",
+        "en": "Sonic Quartz White"
+      },
+      "fuelType": {
+        "ar": "بنزين V6",
+        "en": "V6 Petrol"
+      },
+      "transmission": {
+        "ar": "أوتوماتيك 10 سرعات",
+        "en": "10-Speed Automatic"
+      },
+      "odometerKm": 12100,
+      "emirate": {
+        "ar": "أبوظبي",
+        "en": "Abu Dhabi"
+      },
+      "yardLocation": {
+        "ar": "ساحة ساعد الرئيسية — أبوظبي",
+        "en": "SAAED Central Yard — Abu Dhabi"
+      },
+      "providerId": "prov-ad-fleet",
+      "providerName": {
+        "ar": "هيئة أسطول أبوظبي المؤسسي",
+        "en": "Abu Dhabi Institutional Fleet"
+      },
+      "lifecycleStage": "settled",
+      "estimatedValueFils": 49000000,
+      "startingPriceFils": 41000000,
+      "reservePriceFils": 46000000,
+      "buyNowEnabled": false,
+      "media": [
+        {
+          "id": "m091-1",
+          "url": "/src/assets/images/vehicle_suv_patrol_1795353606593.jpg",
+          "angle": "front",
+          "label": {
+            "ar": "الواجهة الأمامية",
+            "en": "Front View"
+          },
+          "isPrimary": true
+        }
+      ],
+      "documents": [
+        {
+          "id": "d091-1",
+          "title": {
+            "ar": "تقرير الفحص والتسليم",
+            "en": "Inspection & Handover Pack"
+          },
+          "type": "PDF",
+          "verified": true
+        }
+      ],
+      "inspection": {
+        "inspectorName": "Sultan Al Muhairi",
+        "inspectedAt": "2026-10-16T14:38:46.809Z",
+        "overallGrade": "A",
+        "drivable": true,
+        "engineStatus": {
+          "ar": "ممتاز",
+          "en": "Excellent"
+        },
+        "transmissionStatus": {
+          "ar": "ممتاز",
+          "en": "Excellent"
+        },
+        "chassisStatus": {
+          "ar": "سليم",
+          "en": "Clean"
+        },
+        "bodyCondition": {
+          "ar": "طلاء الوكالة",
+          "en": "Factory Paint"
+        },
+        "keysCount": 2,
+        "tiresCondition": {
+          "ar": "90%",
+          "en": "90%"
+        },
+        "damages": [],
+        "notes": {
+          "ar": "تم البيع والتحصيل والتسليم بالكامل.",
+          "en": "Sold, collected, and handed over."
+        },
+        "reportCode": "INSP-SAA-2026-091",
+        "has360Media": false
+      },
+      "lifecycle": [
+        {
+          "id": "lc-091-1",
+          "stage": "settled",
+          "label": {
+            "ar": "تم البيع وإصدار إذن التسليم",
+            "en": "Sold & Release Order Issued"
+          },
+          "actorName": "Tariq Al Shamsi",
+          "actorRole": "finance_officer",
+          "timestamp": "2026-11-02T14:38:46.809Z"
+        }
+      ],
+      "createdAt": "2026-10-11T14:38:46.809Z",
+      "updatedAt": "2026-11-02T14:38:46.809Z"
+    },
+    {
+      "id": "veh-092",
+      "lotNumber": "SAA-2026-092",
+      "vin": "WBA7T2C09NCK88102",
+      "categorySlug": "saloon",
+      "make": "BMW",
+      "model": "740i M-Sport Executive",
+      "year": 2023,
+      "color": {
+        "ar": "فضي أوكسيد",
+        "en": "Oxide Silver"
+      },
+      "fuelType": {
+        "ar": "بنزين",
+        "en": "Petrol"
+      },
+      "transmission": {
+        "ar": "أوتوماتيك 8 سرعات",
+        "en": "8-Speed Auto"
+      },
+      "odometerKm": 22400,
+      "emirate": {
+        "ar": "دبي",
+        "en": "Dubai"
+      },
+      "yardLocation": {
+        "ar": "مركز ساعد دبي",
+        "en": "SAAED Dubai Hub"
+      },
+      "providerId": "prov-ecm",
+      "providerName": {
+        "ar": "الإمارات لحلول النقل التجاري",
+        "en": "Emirates Corporate Mobility"
+      },
+      "lifecycleStage": "settled",
+      "estimatedValueFils": 33500000,
+      "startingPriceFils": 27000000,
+      "reservePriceFils": 31000000,
+      "buyNowEnabled": false,
+      "media": [
+        {
+          "id": "m092-1",
+          "url": "/src/assets/images/vehicle_sedan_executive_1795353606069.jpg",
+          "angle": "front",
+          "label": {
+            "ar": "الواجهة الأمامية",
+            "en": "Front View"
+          },
+          "isPrimary": true
+        }
+      ],
+      "documents": [
+        {
+          "id": "d092-1",
+          "title": {
+            "ar": "تقرير الفحص",
+            "en": "Inspection Report"
+          },
+          "type": "PDF",
+          "verified": true
+        }
+      ],
+      "inspection": {
+        "inspectorName": "Sultan Al Muhairi",
+        "inspectedAt": "2026-09-21T14:38:46.809Z",
+        "overallGrade": "A",
+        "drivable": true,
+        "engineStatus": {
+          "ar": "ممتاز",
+          "en": "Excellent"
+        },
+        "transmissionStatus": {
+          "ar": "ممتاز",
+          "en": "Excellent"
+        },
+        "chassisStatus": {
+          "ar": "سليم",
+          "en": "Clean"
+        },
+        "bodyCondition": {
+          "ar": "ممتاز",
+          "en": "Excellent"
+        },
+        "keysCount": 2,
+        "tiresCondition": {
+          "ar": "85%",
+          "en": "85%"
+        },
+        "damages": [],
+        "notes": {
+          "ar": "تم البيع في مزاد الربع الثالث.",
+          "en": "Sold during Q3 Fleet Auction."
+        },
+        "reportCode": "INSP-SAA-2026-092",
+        "has360Media": false
+      },
+      "lifecycle": [
+        {
+          "id": "lc-092-1",
+          "stage": "settled",
+          "label": {
+            "ar": "تم السداد والتسليم",
+            "en": "Paid & Delivered"
+          },
+          "actorName": "Tariq Al Shamsi",
+          "actorRole": "finance_officer",
+          "timestamp": "2026-10-03T14:38:46.809Z"
+        }
+      ],
+      "createdAt": "2026-09-16T14:38:46.809Z",
+      "updatedAt": "2026-10-03T14:38:46.809Z"
+    },
+    {
+      "id": "veh-093",
+      "lotNumber": "SAA-2026-093",
+      "vin": "JHHYDM1H9NK019244",
+      "categorySlug": "commercial",
+      "make": "Hino",
+      "model": "500 Series Chiller Fleet Truck",
+      "year": 2022,
+      "color": {
+        "ar": "أبيض",
+        "en": "White"
+      },
+      "fuelType": {
+        "ar": "ديزل",
+        "en": "Diesel"
+      },
+      "transmission": {
+        "ar": "يدوي 6 سرعات",
+        "en": "6-Speed Manual"
+      },
+      "odometerKm": 78500,
+      "emirate": {
+        "ar": "الشارقة",
+        "en": "Sharjah"
+      },
+      "yardLocation": {
+        "ar": "ساحة الشارقة الصناعية",
+        "en": "Sharjah Industrial Yard"
+      },
+      "providerId": "prov-ecm",
+      "providerName": {
+        "ar": "الإمارات لحلول النقل التجاري",
+        "en": "Emirates Corporate Mobility"
+      },
+      "lifecycleStage": "ended",
+      "estimatedValueFils": 15500000,
+      "startingPriceFils": 11000000,
+      "reservePriceFils": 14500000,
+      "buyNowEnabled": false,
+      "media": [
+        {
+          "id": "m093-1",
+          "url": "/src/assets/images/vehicle_commercial_fleet_1795353606561.jpg",
+          "angle": "front",
+          "label": {
+            "ar": "الواجهة الأمامية",
+            "en": "Front View"
+          },
+          "isPrimary": true
+        }
+      ],
+      "documents": [
+        {
+          "id": "d093-1",
+          "title": {
+            "ar": "تقرير الفحص",
+            "en": "Inspection Report"
+          },
+          "type": "PDF",
+          "verified": true
+        }
+      ],
+      "inspection": {
+        "inspectorName": "Sultan Al Muhairi",
+        "inspectedAt": "2026-11-10T14:38:46.809Z",
+        "overallGrade": "B",
+        "drivable": true,
+        "engineStatus": {
+          "ar": "جيد",
+          "en": "Good"
+        },
+        "transmissionStatus": {
+          "ar": "جيد",
+          "en": "Good"
+        },
+        "chassisStatus": {
+          "ar": "سليم",
+          "en": "Clean"
+        },
+        "bodyCondition": {
+          "ar": "استخدام تجاري",
+          "en": "Commercial wear"
+        },
+        "keysCount": 2,
+        "tiresCondition": {
+          "ar": "70%",
+          "en": "70%"
+        },
+        "damages": [],
+        "notes": {
+          "ar": "لم يصل العرض إلى السعر الاحتياطي — متاح لإعادة الجدولة.",
+          "en": "Reserve not met — eligible for re-listing."
+        },
+        "reportCode": "INSP-SAA-2026-093",
+        "has360Media": false
+      },
+      "lifecycle": [
+        {
+          "id": "lc-093-1",
+          "stage": "ended",
+          "label": {
+            "ar": "لم يتم البيع (دون الاحتياطي)",
+            "en": "Unsold (Below Reserve)"
+          },
+          "actorName": "Sultan Al Muhairi",
+          "actorRole": "auction_supervisor",
+          "timestamp": "2026-11-18T14:38:46.809Z"
+        }
+      ],
+      "createdAt": "2026-11-05T14:38:46.809Z",
+      "updatedAt": "2026-11-18T14:38:46.809Z"
+    },
+    {
+      "id": "veh-201",
+      "lotNumber": "SAA-2026-201",
+      "vin": "SALGA2BU2PA482910",
+      "categorySlug": "luxury",
+      "make": "Range Rover",
+      "model": "Autobiography P530 LWB",
+      "year": 2024,
+      "color": {
+        "ar": "أزرق بحري",
+        "en": "Belgravia Blue"
+      },
+      "fuelType": {
+        "ar": "بنزين V8",
+        "en": "V8 Petrol"
+      },
+      "transmission": {
+        "ar": "أوتوماتيك 8 سرعات",
+        "en": "8-Speed Auto"
+      },
+      "odometerKm": 18200,
+      "emirate": {
+        "ar": "أبوظبي",
+        "en": "Abu Dhabi"
+      },
+      "yardLocation": {
+        "ar": "ساحة الاستلام والفحص — مصفح",
+        "en": "Intake & Inspection Yard — Mussafah"
+      },
+      "providerId": "prov-ad-fleet",
+      "providerName": {
+        "ar": "هيئة أسطول أبوظبي المؤسسي",
+        "en": "Abu Dhabi Institutional Fleet"
+      },
+      "lifecycleStage": "submitted",
+      "estimatedValueFils": 61000000,
+      "startingPriceFils": 49500000,
+      "reservePriceFils": 56000000,
+      "buyNowEnabled": false,
+      "media": [
+        {
+          "id": "m201-1",
+          "url": "/src/assets/images/vehicle_suv_patrol_1795353606593.jpg",
+          "angle": "front",
+          "label": {
+            "ar": "الواجهة الأمامية",
+            "en": "Front View"
+          },
+          "isPrimary": true
+        },
+        {
+          "id": "m201-2",
+          "url": "/src/assets/images/vehicle_interior_cabin_1795353606434.jpg",
+          "angle": "interior",
+          "label": {
+            "ar": "المقصورة الداخلية",
+            "en": "Interior View"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "id": "d201-1",
+          "title": {
+            "ar": "ملكية المركبة ومستند التوريد",
+            "en": "Registration & Intake Docs"
+          },
+          "type": "PDF",
+          "verified": false
+        }
+      ],
+      "inspection": {
+        "inspectorName": "Pending Technical Review",
+        "inspectedAt": "2026-11-30T02:38:46.809Z",
+        "overallGrade": "A",
+        "drivable": true,
+        "engineStatus": {
+          "ar": "قيد المراجعة الفنية",
+          "en": "Pending Verification"
+        },
+        "transmissionStatus": {
+          "ar": "قيد المراجعة الفنية",
+          "en": "Pending Verification"
+        },
+        "chassisStatus": {
+          "ar": "قيد المراجعة الفنية",
+          "en": "Pending Verification"
+        },
+        "bodyCondition": {
+          "ar": "حالة ممتازة حسب إفادة المقدم",
+          "en": "Reported Excellent by Provider"
+        },
+        "keysCount": 2,
+        "tiresCondition": {
+          "ar": "85%",
+          "en": "85%"
+        },
+        "damages": [],
+        "notes": {
+          "ar": "بانتظار اعتماد المفتش الفني وإدراجها في المزاد القادم.",
+          "en": "Awaiting inspector approval before auction scheduling."
+        },
+        "reportCode": "PENDING-201",
+        "has360Media": false
+      },
+      "lifecycle": [
+        {
+          "id": "lc-201-1",
+          "stage": "submitted",
+          "label": {
+            "ar": "مقدم للمراجعة والاعتماد",
+            "en": "Submitted for Approval"
+          },
+          "actorName": "Abu Dhabi Institutional Fleet",
+          "actorRole": "service_provider",
+          "timestamp": "2026-11-30T02:38:46.809Z"
+        }
+      ],
+      "createdAt": "2026-11-30T02:38:46.809Z",
+      "updatedAt": "2026-11-30T02:38:46.809Z"
+    }
+  ],
+  "auctions": [
+    {
+      "id": "auc-2026-01",
+      "code": "SAAED-AUC-2026-41",
+      "title": {
+        "ar": "المزاد الرئيسي لأسطول أبوظبي والمركبات الفاخرة #41",
+        "en": "Abu Dhabi Flagship Fleet & Prestige Auction #41"
+      },
+      "type": "live_hall",
+      "emirate": {
+        "ar": "أبوظبي",
+        "en": "Abu Dhabi"
+      },
+      "status": "live",
+      "startsAt": "2026-11-30T08:38:46.809Z",
+      "endsAt": "2026-11-30T20:38:46.809Z",
+      "antiSnipeWindowSec": 120,
+      "antiSnipeExtensionSec": 120,
+      "allowPreBid": true,
+      "createdBy": "usr-admin",
+      "approvedBy": "usr-admin",
+      "lotIds": [
+        "lot-101",
+        "lot-102",
+        "lot-103",
+        "lot-104"
+      ],
+      "lifecycle": [
+        {
+          "id": "alc-1",
+          "stage": "created",
+          "label": {
+            "ar": "إنشاء المزاد وتحديد اللوتات",
+            "en": "Auction Created & Lots Sequenced"
+          },
+          "actorName": "Sultan Al Muhairi",
+          "actorRole": "auction_supervisor",
+          "timestamp": "2026-11-27T14:38:46.809Z"
+        },
+        {
+          "id": "alc-2",
+          "stage": "approved",
+          "label": {
+            "ar": "اعتماد ونشر المزاد رسمياً",
+            "en": "Officially Approved & Published"
+          },
+          "actorName": "Eng. Khalid Al Mansoori",
+          "actorRole": "super_admin",
+          "timestamp": "2026-11-28T14:38:46.809Z"
+        },
+        {
+          "id": "alc-3",
+          "stage": "live",
+          "label": {
+            "ar": "فتح باب المزايدة المباشرة",
+            "en": "Live Bidding Opened"
+          },
+          "actorName": "System Auction Engine",
+          "actorRole": "super_admin",
+          "timestamp": "2026-11-30T08:38:46.809Z"
+        }
+      ]
+    },
+    {
+      "id": "auc-2026-02",
+      "code": "SAAED-GOV-2026-12",
+      "title": {
+        "ar": "مزاد مركبات الجهات الحكومية الدوري #12",
+        "en": "Scheduled Government Fleet Auction #12"
+      },
+      "type": "government_fleet",
+      "emirate": {
+        "ar": "أبوظبي",
+        "en": "Abu Dhabi"
+      },
+      "status": "published",
+      "startsAt": "2026-12-01T16:38:46.809Z",
+      "endsAt": "2026-12-02T16:38:46.809Z",
+      "antiSnipeWindowSec": 120,
+      "antiSnipeExtensionSec": 120,
+      "allowPreBid": true,
+      "createdBy": "usr-ops",
+      "approvedBy": "usr-admin",
+      "lotIds": [
+        "lot-105"
+      ],
+      "lifecycle": [
+        {
+          "id": "alc-21",
+          "stage": "published",
+          "label": {
+            "ar": "منشور للمعاينة والمزايدة المسبقة",
+            "en": "Published for Preview & Pre-Bidding"
+          },
+          "actorName": "Eng. Khalid Al Mansoori",
+          "actorRole": "super_admin",
+          "timestamp": "2026-11-29T14:38:46.809Z"
+        }
+      ]
+    },
+    {
+      "id": "auc-2026-00",
+      "code": "SAAED-AUC-2026-40",
+      "title": {
+        "ar": "مزاد الربع الرابع للمركبات المعتمدة #40",
+        "en": "Q4 Institutional Vehicle Auction #40"
+      },
+      "type": "timed",
+      "emirate": {
+        "ar": "دبي",
+        "en": "Dubai"
+      },
+      "status": "closed",
+      "startsAt": "2026-10-26T14:38:46.809Z",
+      "endsAt": "2026-11-18T14:38:46.809Z",
+      "antiSnipeWindowSec": 120,
+      "antiSnipeExtensionSec": 120,
+      "allowPreBid": false,
+      "createdBy": "usr-admin",
+      "approvedBy": "usr-admin",
+      "lotIds": [
+        "lot-106",
+        "lot-091",
+        "lot-092",
+        "lot-093"
+      ],
+      "lifecycle": [
+        {
+          "id": "alc-01",
+          "stage": "closed",
+          "label": {
+            "ar": "إغلاق المزاد وإصدار النتائج",
+            "en": "Auction Closed & Results Issued"
+          },
+          "actorName": "Eng. Khalid Al Mansoori",
+          "actorRole": "super_admin",
+          "timestamp": "2026-11-18T14:38:46.809Z"
+        }
+      ]
+    }
+  ],
+  "lots": [
+    {
+      "id": "lot-101",
+      "auctionId": "auc-2026-01",
+      "vehicleId": "veh-101",
+      "sequenceOrder": 1,
+      "status": "live",
+      "startsAt": "2026-11-30T08:38:46.809Z",
+      "endsAt": "2026-11-30T17:56:46.809Z",
+      "currentBidFils": 26250000,
+      "startingPriceFils": 21500000,
+      "reservePriceFils": 25500000,
+      "reserveMet": true,
+      "buyNowPriceFils": 31000000,
+      "buyNowEnabled": true,
+      "bidCount": 7,
+      "highestBidderId": "usr-bidder-2",
+      "highestBidderCode": "BID-7194",
+      "extensionCount": 0,
+      "allowPreBid": true
+    },
+    {
+      "id": "lot-102",
+      "auctionId": "auc-2026-01",
+      "vehicleId": "veh-102",
+      "sequenceOrder": 2,
+      "status": "pending_approval",
+      "startsAt": "2026-11-30T08:38:46.809Z",
+      "endsAt": "2026-11-30T14:43:16.809Z",
+      "currentBidFils": 34500000,
+      "startingPriceFils": 29500000,
+      "reservePriceFils": 34000000,
+      "reserveMet": true,
+      "buyNowPriceFils": 40500000,
+      "buyNowEnabled": true,
+      "bidCount": 11,
+      "highestBidderId": "usr-bidder-1",
+      "highestBidderCode": "BID-4821",
+      "extensionCount": 1,
+      "allowPreBid": true,
+      "winnerId": "usr-bidder-1",
+      "winnerCode": "BID-4821"
+    },
+    {
+      "id": "lot-103",
+      "auctionId": "auc-2026-01",
+      "vehicleId": "veh-103",
+      "sequenceOrder": 3,
+      "status": "live",
+      "startsAt": "2026-11-30T08:38:46.809Z",
+      "endsAt": "2026-11-30T20:18:46.809Z",
+      "currentBidFils": 62500000,
+      "startingPriceFils": 56000000,
+      "reservePriceFils": 64000000,
+      "reserveMet": false,
+      "buyNowEnabled": false,
+      "bidCount": 5,
+      "highestBidderId": "usr-bidder-2",
+      "highestBidderCode": "BID-7194",
+      "extensionCount": 0,
+      "allowPreBid": true
+    },
+    {
+      "id": "lot-104",
+      "auctionId": "auc-2026-01",
+      "vehicleId": "veh-104",
+      "sequenceOrder": 4,
+      "status": "live",
+      "startsAt": "2026-11-30T08:38:46.809Z",
+      "endsAt": "2026-11-30T16:50:46.809Z",
+      "currentBidFils": 15200000,
+      "startingPriceFils": 13500000,
+      "reservePriceFils": 16500000,
+      "reserveMet": false,
+      "buyNowEnabled": false,
+      "bidCount": 4,
+      "highestBidderId": "usr-bidder-1",
+      "highestBidderCode": "BID-4821",
+      "extensionCount": 0,
+      "allowPreBid": true
+    },
+    {
+      "id": "lot-105",
+      "auctionId": "auc-2026-02",
+      "vehicleId": "veh-105",
+      "sequenceOrder": 1,
+      "status": "starting_soon",
+      "startsAt": "2026-12-01T16:38:46.809Z",
+      "endsAt": "2026-12-02T16:38:46.809Z",
+      "currentBidFils": 17500000,
+      "startingPriceFils": 17500000,
+      "reservePriceFils": 20500000,
+      "reserveMet": false,
+      "buyNowEnabled": false,
+      "bidCount": 0,
+      "extensionCount": 0,
+      "allowPreBid": true
+    },
+    {
+      "id": "lot-106",
+      "auctionId": "auc-2026-00",
+      "vehicleId": "veh-106",
+      "sequenceOrder": 1,
+      "status": "pending_approval",
+      "startsAt": "2026-11-28T14:38:46.809Z",
+      "endsAt": "2026-11-30T10:38:46.809Z",
+      "currentBidFils": 11600000,
+      "startingPriceFils": 7500000,
+      "reservePriceFils": 11000000,
+      "reserveMet": true,
+      "buyNowEnabled": false,
+      "bidCount": 9,
+      "highestBidderId": "usr-bidder-1",
+      "highestBidderCode": "BID-4821",
+      "winnerId": "usr-bidder-1",
+      "winnerCode": "BID-4821",
+      "extensionCount": 0,
+      "allowPreBid": false
+    },
+    {
+      "id": "lot-091",
+      "auctionId": "auc-2026-00",
+      "vehicleId": "veh-091",
+      "sequenceOrder": 2,
+      "status": "sold",
+      "startsAt": "2026-10-28T14:38:46.809Z",
+      "endsAt": "2026-10-31T14:38:46.809Z",
+      "currentBidFils": 49800000,
+      "startingPriceFils": 41000000,
+      "reservePriceFils": 46000000,
+      "reserveMet": true,
+      "buyNowEnabled": false,
+      "bidCount": 16,
+      "highestBidderId": "usr-bidder-1",
+      "highestBidderCode": "BID-4821",
+      "winnerId": "usr-bidder-1",
+      "winnerCode": "BID-4821",
+      "saleApprovedAt": "2026-11-01T14:38:46.809Z",
+      "saleApprovedBy": "usr-admin",
+      "extensionCount": 2,
+      "allowPreBid": false
+    },
+    {
+      "id": "lot-092",
+      "auctionId": "auc-2026-00",
+      "vehicleId": "veh-092",
+      "sequenceOrder": 3,
+      "status": "sold",
+      "startsAt": "2026-09-27T14:38:46.809Z",
+      "endsAt": "2026-10-01T14:38:46.809Z",
+      "currentBidFils": 33200000,
+      "startingPriceFils": 27000000,
+      "reservePriceFils": 31000000,
+      "reserveMet": true,
+      "buyNowEnabled": false,
+      "bidCount": 14,
+      "highestBidderId": "usr-bidder-2",
+      "highestBidderCode": "BID-7194",
+      "winnerId": "usr-bidder-2",
+      "winnerCode": "BID-7194",
+      "saleApprovedAt": "2026-10-02T14:38:46.809Z",
+      "saleApprovedBy": "usr-admin",
+      "extensionCount": 1,
+      "allowPreBid": false
+    },
+    {
+      "id": "lot-093",
+      "auctionId": "auc-2026-00",
+      "vehicleId": "veh-093",
+      "sequenceOrder": 4,
+      "status": "unsold",
+      "startsAt": "2026-11-14T14:38:46.809Z",
+      "endsAt": "2026-11-18T14:38:46.809Z",
+      "currentBidFils": 13100000,
+      "startingPriceFils": 11000000,
+      "reservePriceFils": 14500000,
+      "reserveMet": false,
+      "buyNowEnabled": false,
+      "bidCount": 5,
+      "highestBidderId": "usr-bidder-2",
+      "highestBidderCode": "BID-7194",
+      "extensionCount": 0,
+      "allowPreBid": false
+    }
+  ],
+  "bids": [
+    {
+      "id": "bid-1",
+      "lotId": "lot-101",
+      "auctionId": "auc-2026-01",
+      "bidderId": "usr-bidder-1",
+      "bidderCode": "BID-4821",
+      "amountFils": 25500000,
+      "isAutoBid": false,
+      "isPreBid": false,
+      "idempotencyKey": "seed-bid-1",
+      "serverTimestamp": "2026-11-30T13:43:46.809Z",
+      "status": "outbid"
+    },
+    {
+      "id": "bid-2",
+      "lotId": "lot-101",
+      "auctionId": "auc-2026-01",
+      "bidderId": "usr-bidder-2",
+      "bidderCode": "BID-7194",
+      "amountFils": 26250000,
+      "isAutoBid": false,
+      "isPreBid": false,
+      "idempotencyKey": "seed-bid-2",
+      "serverTimestamp": "2026-11-30T14:16:46.809Z",
+      "status": "winning"
+    },
+    {
+      "id": "bid-3",
+      "lotId": "lot-102",
+      "auctionId": "auc-2026-01",
+      "bidderId": "usr-bidder-2",
+      "bidderCode": "BID-7194",
+      "amountFils": 34000000,
+      "isAutoBid": false,
+      "isPreBid": false,
+      "idempotencyKey": "seed-bid-3",
+      "serverTimestamp": "2026-11-30T14:20:46.809Z",
+      "status": "outbid"
+    },
+    {
+      "id": "bid-4",
+      "lotId": "lot-102",
+      "auctionId": "auc-2026-01",
+      "bidderId": "usr-bidder-1",
+      "bidderCode": "BID-4821",
+      "amountFils": 34500000,
+      "isAutoBid": false,
+      "isPreBid": false,
+      "idempotencyKey": "seed-bid-4",
+      "serverTimestamp": "2026-11-30T14:32:46.809Z",
+      "status": "winning"
+    },
+    {
+      "id": "bid-5",
+      "lotId": "lot-103",
+      "auctionId": "auc-2026-01",
+      "bidderId": "usr-bidder-2",
+      "bidderCode": "BID-7194",
+      "amountFils": 62500000,
+      "isAutoBid": false,
+      "isPreBid": false,
+      "idempotencyKey": "seed-bid-5",
+      "serverTimestamp": "2026-11-30T14:24:46.809Z",
+      "status": "winning"
+    },
+    {
+      "id": "bid-6",
+      "lotId": "lot-104",
+      "auctionId": "auc-2026-01",
+      "bidderId": "usr-bidder-1",
+      "bidderCode": "BID-4821",
+      "amountFils": 15200000,
+      "isAutoBid": false,
+      "isPreBid": false,
+      "idempotencyKey": "seed-bid-6",
+      "serverTimestamp": "2026-11-30T14:03:46.809Z",
+      "status": "winning"
+    }
+  ],
+  "autoBids": [
+    {
+      "id": "ab-1796050489809-b5c5",
+      "lotId": "lot-101",
+      "bidderId": "usr-bidder-1",
+      "bidderCode": "BID-4821",
+      "maxAmountFils": null,
+      "active": false,
+      "updatedAt": "2026-11-30T14:55:43.536Z"
+    },
+    {
+      "id": "ab-1796050633632-b813",
+      "lotId": "lot-104",
+      "bidderId": "usr-bidder-1",
+      "bidderCode": "BID-4821",
+      "maxAmountFils": 15500000,
+      "active": false,
+      "updatedAt": "2026-11-30T14:57:13.637Z"
+    }
+  ],
+  "feeRules": [
+    {
+      "id": "fee-standard",
+      "name": {
+        "ar": "التعرفة القياسية للمركبات الخفيفة",
+        "en": "Standard Light Vehicle Schedule"
+      },
+      "categorySlug": "all",
+      "auctionType": "all",
+      "saaedCommissionBps": 500,
+      "thirdPartyShareBps": 150,
+      "platformFeeFils": 45000,
+      "postSaleAdminFeeFils": 35000,
+      "forkliftFeeFils": 15000,
+      "transportFeeFils": 45000,
+      "additionalFeeFils": 10000,
+      "vatRateBps": 500
+    },
+    {
+      "id": "fee-luxury",
+      "name": {
+        "ar": "تعرفة المركبات الفاخرة والنخبة",
+        "en": "Luxury & Prestige Fee Schedule"
+      },
+      "categorySlug": "luxury",
+      "auctionType": "all",
+      "saaedCommissionBps": 450,
+      "thirdPartyShareBps": 100,
+      "platformFeeFils": 85000,
+      "postSaleAdminFeeFils": 50000,
+      "forkliftFeeFils": 25000,
+      "transportFeeFils": 75000,
+      "additionalFeeFils": 15000,
+      "vatRateBps": 500
+    },
+    {
+      "id": "fee-gov",
+      "name": {
+        "ar": "اتفاقية مزادات الجهات الحكومية",
+        "en": "Government Fleet Contract Schedule"
+      },
+      "categorySlug": "government",
+      "auctionType": "government_fleet",
+      "saaedCommissionBps": 350,
+      "thirdPartyShareBps": 0,
+      "platformFeeFils": 30000,
+      "postSaleAdminFeeFils": 25000,
+      "forkliftFeeFils": 12000,
+      "transportFeeFils": 40000,
+      "additionalFeeFils": 0,
+      "vatRateBps": 500
+    },
+    {
+      "id": "fee-commercial",
+      "name": {
+        "ar": "تعرفة الشاحنات والمركبات التجارية",
+        "en": "Commercial & Heavy Fleet Schedule"
+      },
+      "categorySlug": "trucks",
+      "auctionType": "all",
+      "saaedCommissionBps": 400,
+      "thirdPartyShareBps": 125,
+      "platformFeeFils": 60000,
+      "postSaleAdminFeeFils": 40000,
+      "forkliftFeeFils": 35000,
+      "transportFeeFils": 95000,
+      "additionalFeeFils": 15000,
+      "vatRateBps": 500
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-2026-091",
+      "invoiceNumber": "INV-SAA-2026-0091",
+      "lotId": "lot-091",
+      "auctionId": "auc-2026-00",
+      "vehicleId": "veh-091",
+      "buyerId": "usr-bidder-1",
+      "buyerName": "Rashid Al Nuaimi",
+      "providerId": "prov-ad-fleet",
+      "hammerPriceFils": 49800000,
+      "saaedCommissionFils": 2490000,
+      "thirdPartyShareFils": 747000,
+      "platformFeeFils": 45000,
+      "adminFeeFils": 35000,
+      "forkliftFeeFils": 15000,
+      "transportFeeFils": 45000,
+      "additionalFeeFils": 10000,
+      "vatFils": 7500,
+      "totalDueFils": 49957500,
+      "paidFils": 49957500,
+      "netProviderPayoutFils": 46563000,
+      "status": "paid",
+      "paymentMethod": "bank_transfer_verified",
+      "releaseOrderCode": "REL-SAA-2026-0091",
+      "deliveryConfirmedAt": "2026-11-04T14:38:46.809Z",
+      "dueDate": "2026-11-04T14:38:46.809Z",
+      "createdAt": "2026-11-01T14:38:46.809Z",
+      "paidAt": "2026-11-02T14:38:46.809Z"
+    },
+    {
+      "id": "inv-2026-092",
+      "invoiceNumber": "INV-SAA-2026-0092",
+      "lotId": "lot-092",
+      "auctionId": "auc-2026-00",
+      "vehicleId": "veh-092",
+      "buyerId": "usr-bidder-2",
+      "buyerName": "Hamdan Al Ketbi",
+      "providerId": "prov-ecm",
+      "hammerPriceFils": 33200000,
+      "saaedCommissionFils": 1660000,
+      "thirdPartyShareFils": 498000,
+      "platformFeeFils": 45000,
+      "adminFeeFils": 35000,
+      "forkliftFeeFils": 0,
+      "transportFeeFils": 0,
+      "additionalFeeFils": 10000,
+      "vatFils": 4500,
+      "totalDueFils": 33294500,
+      "paidFils": 33294500,
+      "netProviderPayoutFils": 31042000,
+      "status": "paid",
+      "paymentMethod": "bank_transfer_verified",
+      "releaseOrderCode": "REL-SAA-2026-0092",
+      "deliveryConfirmedAt": "2026-10-06T14:38:46.809Z",
+      "dueDate": "2026-10-05T14:38:46.809Z",
+      "createdAt": "2026-10-02T14:38:46.809Z",
+      "paidAt": "2026-10-03T14:38:46.809Z"
+    }
+  ],
+  "deposits": [
+    {
+      "id": "dep-test-1796050633679",
+      "userId": "usr-bidder-1",
+      "userName": "Rashid Al Nuaimi",
+      "amountFils": 100000,
+      "type": "deposit",
+      "status": "active",
+      "reference": "RCP-SAA-2026-45906",
+      "notes": "Sandbox Test Checkout Top-Up",
+      "createdAt": "2026-11-30T14:57:13.679Z"
+    },
+    {
+      "id": "dep-top-1796050633661",
+      "userId": "usr-bidder-1",
+      "userName": "Rashid Al Nuaimi",
+      "amountFils": 500000,
+      "type": "topup_request",
+      "status": "rejected",
+      "reference": "TEST-REF-01",
+      "createdAt": "2026-11-30T14:57:13.661Z",
+      "reason": "Smoke test cleanup"
+    },
+    {
+      "id": "dep-test-1796050543595",
+      "userId": "usr-bidder-1",
+      "userName": "Rashid Al Nuaimi",
+      "amountFils": 100000,
+      "type": "deposit",
+      "status": "active",
+      "reference": "RCP-SAA-2026-27422",
+      "notes": "Sandbox Test Checkout Top-Up",
+      "createdAt": "2026-11-30T14:55:43.595Z"
+    },
+    {
+      "id": "dep-top-1796050543557",
+      "userId": "usr-bidder-1",
+      "userName": "Rashid Al Nuaimi",
+      "amountFils": 500000,
+      "type": "topup_request",
+      "status": "pending_review",
+      "reference": "TEST-REF-01",
+      "createdAt": "2026-11-30T14:55:43.557Z"
+    },
+    {
+      "id": "dep-1",
+      "userId": "usr-bidder-1",
+      "userName": "Rashid Al Nuaimi",
+      "amountFils": 7500000,
+      "type": "deposit",
+      "status": "active",
+      "reference": "DEP-UAE-88412",
+      "createdAt": "2026-10-21T14:38:46.809Z"
+    },
+    {
+      "id": "dep-2",
+      "userId": "usr-bidder-2",
+      "userName": "Hamdan Al Ketbi",
+      "amountFils": 6000000,
+      "type": "deposit",
+      "status": "active",
+      "reference": "DEP-UAE-88920",
+      "createdAt": "2026-10-31T14:38:46.809Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "not-1796050633718-cf7b0a",
+      "userId": "usr-bidder-1",
+      "type": "operational_alert",
+      "title": {
+        "ar": "تم رفض طلب التأمين (TEST-REF-01)",
+        "en": "Deposit Request Declined (TEST-REF-01)"
+      },
+      "message": {
+        "ar": "السبب: Smoke test cleanup",
+        "en": "Reason: Smoke test cleanup"
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:57:13.718Z"
+    },
+    {
+      "id": "not-1796050633711-5a74f9",
+      "userId": "usr-reg-1",
+      "type": "operational_alert",
+      "title": {
+        "ar": "مراجعة التحقق من الهوية KYC — يتطلب إعادة تقديم",
+        "en": "KYC Review — Resubmission Required"
+      },
+      "message": {
+        "ar": "السبب: Smoke test reset",
+        "en": "Reason: Smoke test reset"
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:57:13.711Z"
+    },
+    {
+      "id": "not-1796050633661-77d240",
+      "userId": "usr-finance",
+      "type": "operational_alert",
+      "title": {
+        "ar": "طلب تعزيز تأمين جديد: راشد النعيمي",
+        "en": "New Deposit Top-Up Request: Rashid Al Nuaimi"
+      },
+      "message": {
+        "ar": "المبلغ المطلوب: 5,000 AED.",
+        "en": "Requested amount: 5,000 AED."
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:57:13.661Z"
+    },
+    {
+      "id": "not-1796050633609-b09254",
+      "userId": "usr-admin",
+      "type": "operational_alert",
+      "title": {
+        "ar": "طلب توثيق هوية KYC جديد: ماجد السويدي",
+        "en": "New KYC Verification Submission: Majed Al Suwaidi"
+      },
+      "message": {
+        "ar": "نوع الوثيقة: emirates_id — الرقم المقنع: **************67-1.",
+        "en": "Document: emirates_id (**************67-1) awaiting review."
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:57:13.609Z"
+    },
+    {
+      "id": "not-1796050620032-34be21",
+      "userId": "usr-admin",
+      "type": "operational_alert",
+      "title": {
+        "ar": "طلب توثيق هوية KYC جديد: ماجد السويدي",
+        "en": "New KYC Verification Submission: Majed Al Suwaidi"
+      },
+      "message": {
+        "ar": "نوع الوثيقة: emirates_id — الرقم المقنع: **************67-1.",
+        "en": "Document: emirates_id (**************67-1) awaiting review."
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:57:00.032Z"
+    },
+    {
+      "id": "not-1796050597826-210cab",
+      "userId": "usr-admin",
+      "type": "operational_alert",
+      "title": {
+        "ar": "طلب توثيق هوية KYC جديد: ماجد السويدي",
+        "en": "New KYC Verification Submission: Majed Al Suwaidi"
+      },
+      "message": {
+        "ar": "نوع الوثيقة: emirates_id — الرقم المقنع: **************67-1.",
+        "en": "Document: emirates_id (**************67-1) awaiting review."
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:56:37.826Z"
+    },
+    {
+      "id": "not-1796050583597-85b0f7",
+      "userId": "usr-admin",
+      "type": "operational_alert",
+      "title": {
+        "ar": "طلب توثيق هوية KYC جديد: ماجد السويدي",
+        "en": "New KYC Verification Submission: Majed Al Suwaidi"
+      },
+      "message": {
+        "ar": "نوع الوثيقة: emirates_id — الرقم المقنع: **************67-1.",
+        "en": "Document: emirates_id (**************67-1) awaiting review."
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:56:23.597Z"
+    },
+    {
+      "id": "not-1796050543582-0bf812",
+      "userId": "usr-finance",
+      "type": "operational_alert",
+      "title": {
+        "ar": "طلب تعزيز تأمين جديد: راشد النعيمي",
+        "en": "New Deposit Top-Up Request: Rashid Al Nuaimi"
+      },
+      "message": {
+        "ar": "المبلغ المطلوب: 5,000 AED.",
+        "en": "Requested amount: 5,000 AED."
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:55:43.582Z"
+    },
+    {
+      "id": "not-1796050543510-80cea8",
+      "userId": "usr-admin",
+      "type": "operational_alert",
+      "title": {
+        "ar": "طلب توثيق هوية KYC جديد: ماجد السويدي",
+        "en": "New KYC Verification Submission: Majed Al Suwaidi"
+      },
+      "message": {
+        "ar": "نوع الوثيقة: emirates_id — الرقم المقنع: **************67-1.",
+        "en": "Document: emirates_id (**************67-1) awaiting review."
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:55:43.510Z"
+    },
+    {
+      "id": "not-1796050518586-1e0e87",
+      "userId": "usr-admin",
+      "type": "operational_alert",
+      "title": {
+        "ar": "طلب توثيق هوية KYC جديد: ماجد السويدي",
+        "en": "New KYC Verification Submission: Majed Al Suwaidi"
+      },
+      "message": {
+        "ar": "نوع الوثيقة: emirates_id — الرقم المقنع: **************67-1.",
+        "en": "Document: emirates_id (**************67-1) awaiting review."
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:55:18.586Z"
+    },
+    {
+      "id": "not-1796050506239-2f54c0",
+      "userId": "usr-admin",
+      "type": "operational_alert",
+      "title": {
+        "ar": "طلب توثيق هوية KYC جديد: ماجد السويدي",
+        "en": "New KYC Verification Submission: Majed Al Suwaidi"
+      },
+      "message": {
+        "ar": "نوع الوثيقة: emirates_id — الرقم المقنع: **************67-1.",
+        "en": "Document: emirates_id (**************67-1) awaiting review."
+      },
+      "read": false,
+      "createdAt": "2026-11-30T14:55:06.239Z"
+    },
+    {
+      "id": "not-1796049796895-26207e",
+      "userId": "usr-bidder-1",
+      "type": "auction_won",
+      "title": {
+        "ar": "انتهى المزاد على اللوت SAA-2026-102 — أنت أعلى مزايد",
+        "en": "Auction closed for Lot SAA-2026-102 — You are the leading bidder"
+      },
+      "message": {
+        "ar": "تم بلوغ السعر الاحتياطي وجاري اعتماد النتيجة وإصدار الفاتورة.",
+        "en": "Reserve met. Sale approval and invoicing are underway."
+      },
+      "lotId": "lot-102",
+      "read": false,
+      "createdAt": "2026-11-30T14:43:16.895Z"
+    },
+    {
+      "id": "not-1",
+      "userId": "usr-bidder-1",
+      "type": "outbid",
+      "title": {
+        "ar": "تم تجاوز عرضك على اللوت SAA-2026-101",
+        "en": "You were outbid on Lot SAA-2026-101"
+      },
+      "message": {
+        "ar": "سجل مزايد آخر عرضاً بقيمة 262,500 AED على Toyota Land Cruiser 300.",
+        "en": "Another participant placed 262,500 AED on Toyota Land Cruiser 300."
+      },
+      "lotId": "lot-101",
+      "read": false,
+      "createdAt": "2026-11-30T14:16:46.809Z"
+    },
+    {
+      "id": "not-2",
+      "userId": "usr-bidder-1",
+      "type": "ending_soon",
+      "title": {
+        "ar": "ينتهي قريباً: Mercedes-Benz S 500",
+        "en": "Ending Soon: Mercedes-Benz S 500"
+      },
+      "message": {
+        "ar": "أنت صاحب أعلى عرض حالياً على اللوت SAA-2026-102 — تبقى دقائق معدودة.",
+        "en": "You are currently highest bidder on Lot SAA-2026-102 — minutes remaining."
+      },
+      "lotId": "lot-102",
+      "read": false,
+      "createdAt": "2026-11-30T14:33:46.809Z"
+    },
+    {
+      "id": "not-3",
+      "userId": "usr-admin",
+      "type": "operational_alert",
+      "title": {
+        "ar": "مركبة جديدة بانتظار الاعتماد الفني",
+        "en": "New Vehicle Pending Technical Approval"
+      },
+      "message": {
+        "ar": "قدمت هيئة أسطول أبوظبي مركبة Range Rover Autobiography (SAA-2026-201).",
+        "en": "Abu Dhabi Institutional Fleet submitted Range Rover Autobiography (SAA-2026-201)."
+      },
+      "read": true,
+      "createdAt": "2026-11-30T02:38:46.809Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-1796050633718-b1f549",
+      "actorId": "usr-admin",
+      "actorName": "Eng. Khalid Al Mansoori",
+      "actorRole": "super_admin",
+      "action": "DEPOSIT_REQUEST_REJECTED",
+      "entityType": "deposit",
+      "entityId": "dep-top-1796050633661",
+      "summary": "Rejected topup_request TEST-REF-01: Smoke test cleanup",
+      "timestamp": "2026-11-30T14:57:13.718Z"
+    },
+    {
+      "id": "aud-1796050633712-309c52",
+      "actorId": "usr-admin",
+      "actorName": "Eng. Khalid Al Mansoori",
+      "actorRole": "super_admin",
+      "action": "KYC_REJECT",
+      "entityType": "user",
+      "entityId": "usr-reg-1",
+      "summary": "KYC reject for user@example.ae.",
+      "timestamp": "2026-11-30T14:57:13.712Z"
+    },
+    {
+      "id": "aud-1796050633706-0cac82",
+      "actorId": "usr-admin",
+      "actorName": "Eng. Khalid Al Mansoori",
+      "actorRole": "super_admin",
+      "action": "AUCTION_RESUMED",
+      "entityType": "auction",
+      "entityId": "auc-2026-01",
+      "summary": "Resumed auction SAAED-AUC-2026-41.",
+      "timestamp": "2026-11-30T14:57:13.706Z"
+    },
+    {
+      "id": "aud-1796050633694-8cb521",
+      "actorId": "usr-admin",
+      "actorName": "Eng. Khalid Al Mansoori",
+      "actorRole": "super_admin",
+      "action": "AUCTION_PAUSED",
+      "entityType": "auction",
+      "entityId": "auc-2026-01",
+      "summary": "Paused auction SAAED-AUC-2026-41: Smoke test pause.",
+      "timestamp": "2026-11-30T14:57:13.695Z"
+    },
+    {
+      "id": "aud-1796050633679-6aa009",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "CHECKOUT_TEST_DEPOSIT_ADDED",
+      "entityType": "deposit",
+      "entityId": "tx-1796050633668-9ae8",
+      "summary": "Sandbox test deposit +1000 AED (RCP-SAA-2026-45906).",
+      "timestamp": "2026-11-30T14:57:13.679Z"
+    },
+    {
+      "id": "aud-1796050633661-13c4f5",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "DEPOSIT_TOPUP_REQUESTED",
+      "entityType": "deposit",
+      "entityId": "dep-top-1796050633661",
+      "summary": "Requested deposit top-up of 5000 AED (TEST-REF-01).",
+      "timestamp": "2026-11-30T14:57:13.661Z"
+    },
+    {
+      "id": "aud-1796050633643-c21c4d",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "PROFILE_UPDATED",
+      "entityType": "user",
+      "entityId": "usr-bidder-1",
+      "summary": "Updated account profile and notification preferences.",
+      "timestamp": "2026-11-30T14:57:13.643Z"
+    },
+    {
+      "id": "aud-1796050633637-7daefc",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "AUTOBID_CANCELLED",
+      "entityType": "lot",
+      "entityId": "lot-104",
+      "summary": "BID-4821 cancelled Auto-Bid on SAA-2026-104.",
+      "timestamp": "2026-11-30T14:57:13.637Z"
+    },
+    {
+      "id": "aud-1796050633632-46a8b9",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "AUTOBID_CONFIGURED",
+      "entityType": "lot",
+      "entityId": "lot-104",
+      "summary": "BID-4821 configured Auto-Bid ceiling on SAA-2026-104.",
+      "timestamp": "2026-11-30T14:57:13.632Z"
+    },
+    {
+      "id": "aud-1796050633609-c85acb",
+      "actorId": "usr-reg-1",
+      "actorName": "Majed Al Suwaidi",
+      "actorRole": "registered_user",
+      "action": "KYC_SUBMITTED",
+      "entityType": "user",
+      "entityId": "usr-reg-1",
+      "summary": "Submitted emirates_id (**************67-1) for compliance verification.",
+      "timestamp": "2026-11-30T14:57:13.609Z"
+    },
+    {
+      "id": "aud-1796050620032-464805",
+      "actorId": "usr-reg-1",
+      "actorName": "Majed Al Suwaidi",
+      "actorRole": "registered_user",
+      "action": "KYC_SUBMITTED",
+      "entityType": "user",
+      "entityId": "usr-reg-1",
+      "summary": "Submitted emirates_id (**************67-1) for compliance verification.",
+      "timestamp": "2026-11-30T14:57:00.032Z"
+    },
+    {
+      "id": "aud-1796050597826-2827ce",
+      "actorId": "usr-reg-1",
+      "actorName": "Majed Al Suwaidi",
+      "actorRole": "registered_user",
+      "action": "KYC_SUBMITTED",
+      "entityType": "user",
+      "entityId": "usr-reg-1",
+      "summary": "Submitted emirates_id (**************67-1) for compliance verification.",
+      "timestamp": "2026-11-30T14:56:37.826Z"
+    },
+    {
+      "id": "aud-1796050583597-35404f",
+      "actorId": "usr-reg-1",
+      "actorName": "Majed Al Suwaidi",
+      "actorRole": "registered_user",
+      "action": "KYC_SUBMITTED",
+      "entityType": "user",
+      "entityId": "usr-reg-1",
+      "summary": "Submitted emirates_id (**************67-1) for compliance verification.",
+      "timestamp": "2026-11-30T14:56:23.597Z"
+    },
+    {
+      "id": "aud-1796050543623-c6013b",
+      "actorId": "usr-admin",
+      "actorName": "Eng. Khalid Al Mansoori",
+      "actorRole": "super_admin",
+      "action": "AUCTION_RESUMED",
+      "entityType": "auction",
+      "entityId": "auc-2026-01",
+      "summary": "Resumed auction SAAED-AUC-2026-41.",
+      "timestamp": "2026-11-30T14:55:43.623Z"
+    },
+    {
+      "id": "aud-1796050543608-d75c5f",
+      "actorId": "usr-admin",
+      "actorName": "Eng. Khalid Al Mansoori",
+      "actorRole": "super_admin",
+      "action": "AUCTION_PAUSED",
+      "entityType": "auction",
+      "entityId": "auc-2026-01",
+      "summary": "Paused auction SAAED-AUC-2026-41: Smoke test pause.",
+      "timestamp": "2026-11-30T14:55:43.609Z"
+    },
+    {
+      "id": "aud-1796050543595-e2c17f",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "CHECKOUT_TEST_DEPOSIT_ADDED",
+      "entityType": "deposit",
+      "entityId": "tx-1796050543587-c310",
+      "summary": "Sandbox test deposit +1000 AED (RCP-SAA-2026-27422).",
+      "timestamp": "2026-11-30T14:55:43.595Z"
+    },
+    {
+      "id": "aud-1796050543557-6b0add",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "DEPOSIT_TOPUP_REQUESTED",
+      "entityType": "deposit",
+      "entityId": "dep-top-1796050543557",
+      "summary": "Requested deposit top-up of 5000 AED (TEST-REF-01).",
+      "timestamp": "2026-11-30T14:55:43.557Z"
+    },
+    {
+      "id": "aud-1796050543544-bc123e",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "PROFILE_UPDATED",
+      "entityType": "user",
+      "entityId": "usr-bidder-1",
+      "summary": "Updated account profile and notification preferences.",
+      "timestamp": "2026-11-30T14:55:43.544Z"
+    },
+    {
+      "id": "aud-1796050543536-7977e1",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "AUTOBID_CANCELLED",
+      "entityType": "lot",
+      "entityId": "lot-101",
+      "summary": "BID-4821 cancelled Auto-Bid on SAA-2026-101.",
+      "timestamp": "2026-11-30T14:55:43.536Z"
+    },
+    {
+      "id": "aud-1796050543531-8a460c",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "AUTOBID_CONFIGURED",
+      "entityType": "lot",
+      "entityId": "lot-101",
+      "summary": "BID-4821 configured Auto-Bid ceiling on SAA-2026-101.",
+      "timestamp": "2026-11-30T14:55:43.531Z"
+    },
+    {
+      "id": "aud-1796050543510-a8bc5b",
+      "actorId": "usr-reg-1",
+      "actorName": "Majed Al Suwaidi",
+      "actorRole": "registered_user",
+      "action": "KYC_SUBMITTED",
+      "entityType": "user",
+      "entityId": "usr-reg-1",
+      "summary": "Submitted emirates_id (**************67-1) for compliance verification.",
+      "timestamp": "2026-11-30T14:55:43.510Z"
+    },
+    {
+      "id": "aud-1796050518615-abe73e",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "PROFILE_UPDATED",
+      "entityType": "user",
+      "entityId": "usr-bidder-1",
+      "summary": "Updated account profile and notification preferences.",
+      "timestamp": "2026-11-30T14:55:18.615Z"
+    },
+    {
+      "id": "aud-1796050518610-71f024",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "AUTOBID_CANCELLED",
+      "entityType": "lot",
+      "entityId": "lot-101",
+      "summary": "BID-4821 cancelled Auto-Bid on SAA-2026-101.",
+      "timestamp": "2026-11-30T14:55:18.610Z"
+    },
+    {
+      "id": "aud-1796050518605-1c380f",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "AUTOBID_CONFIGURED",
+      "entityType": "lot",
+      "entityId": "lot-101",
+      "summary": "BID-4821 configured Auto-Bid ceiling on SAA-2026-101.",
+      "timestamp": "2026-11-30T14:55:18.605Z"
+    },
+    {
+      "id": "aud-1796050518585-7c60e5",
+      "actorId": "usr-reg-1",
+      "actorName": "Majed Al Suwaidi",
+      "actorRole": "registered_user",
+      "action": "KYC_SUBMITTED",
+      "entityType": "user",
+      "entityId": "usr-reg-1",
+      "summary": "Submitted emirates_id (**************67-1) for compliance verification.",
+      "timestamp": "2026-11-30T14:55:18.586Z"
+    },
+    {
+      "id": "aud-1796050506282-e4409a",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "PROFILE_UPDATED",
+      "entityType": "user",
+      "entityId": "usr-bidder-1",
+      "summary": "Updated account profile and notification preferences.",
+      "timestamp": "2026-11-30T14:55:06.282Z"
+    },
+    {
+      "id": "aud-1796050506276-5b9cf8",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "AUTOBID_CANCELLED",
+      "entityType": "lot",
+      "entityId": "lot-101",
+      "summary": "BID-4821 cancelled Auto-Bid on SAA-2026-101.",
+      "timestamp": "2026-11-30T14:55:06.276Z"
+    },
+    {
+      "id": "aud-1796050506268-f045ce",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "AUTOBID_CONFIGURED",
+      "entityType": "lot",
+      "entityId": "lot-101",
+      "summary": "BID-4821 configured Auto-Bid ceiling on SAA-2026-101.",
+      "timestamp": "2026-11-30T14:55:06.268Z"
+    },
+    {
+      "id": "aud-1796050506239-7c34d5",
+      "actorId": "usr-reg-1",
+      "actorName": "Majed Al Suwaidi",
+      "actorRole": "registered_user",
+      "action": "KYC_SUBMITTED",
+      "entityType": "user",
+      "entityId": "usr-reg-1",
+      "summary": "Submitted emirates_id (**************67-1) for compliance verification.",
+      "timestamp": "2026-11-30T14:55:06.239Z"
+    },
+    {
+      "id": "aud-1796050489826-d1f935",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "PROFILE_UPDATED",
+      "entityType": "user",
+      "entityId": "usr-bidder-1",
+      "summary": "Updated account profile and notification preferences.",
+      "timestamp": "2026-11-30T14:54:49.826Z"
+    },
+    {
+      "id": "aud-1796050489818-c1bda8",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "AUTOBID_CANCELLED",
+      "entityType": "lot",
+      "entityId": "lot-101",
+      "summary": "BID-4821 cancelled Auto-Bid on SAA-2026-101.",
+      "timestamp": "2026-11-30T14:54:49.818Z"
+    },
+    {
+      "id": "aud-1796050489810-85b3f5",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "AUTOBID_CONFIGURED",
+      "entityType": "lot",
+      "entityId": "lot-101",
+      "summary": "BID-4821 configured Auto-Bid ceiling on SAA-2026-101.",
+      "timestamp": "2026-11-30T14:54:49.810Z"
+    },
+    {
+      "id": "aud-1796049796895-e78780",
+      "actorId": "system",
+      "actorName": "Auction Engine",
+      "actorRole": "super_admin",
+      "action": "LOT_CLOSED",
+      "entityType": "lot",
+      "entityId": "lot-102",
+      "summary": "Lot SAA-2026-102 closed with status pending_approval at 345000 AED.",
+      "timestamp": "2026-11-30T14:43:16.895Z"
+    },
+    {
+      "id": "aud-1",
+      "actorId": "usr-admin",
+      "actorName": "Eng. Khalid Al Mansoori",
+      "actorRole": "super_admin",
+      "action": "AUCTION_PUBLISHED",
+      "entityType": "auction",
+      "entityId": "auc-2026-01",
+      "summary": "Published Auction SAAED-AUC-2026-41 with 4 verified lots.",
+      "timestamp": "2026-11-28T14:38:46.809Z"
+    },
+    {
+      "id": "aud-2",
+      "actorId": "usr-ops",
+      "actorName": "Sultan Al Muhairi",
+      "actorRole": "auction_supervisor",
+      "action": "VEHICLE_APPROVED",
+      "entityType": "vehicle",
+      "entityId": "veh-101",
+      "summary": "Approved vehicle SAA-2026-101 after 220-point inspection Grade A.",
+      "timestamp": "2026-11-27T14:38:46.809Z"
+    },
+    {
+      "id": "aud-3",
+      "actorId": "usr-bidder-1",
+      "actorName": "Rashid Al Nuaimi",
+      "actorRole": "verified_bidder",
+      "action": "BID_ACCEPTED",
+      "entityType": "lot",
+      "entityId": "lot-102",
+      "summary": "Accepted manual bid 345,000 AED by BID-4821 on Lot SAA-2026-102.",
+      "timestamp": "2026-11-30T14:32:46.809Z"
+    }
+  ],
+  "disputes": [],
+  "pulse": [
+    {
+      "id": "pls-1",
+      "kind": "bid",
+      "lotId": "lot-102",
+      "lotNumber": "SAA-2026-102",
+      "vehicleLabel": "2023 Mercedes-Benz S 500 4MATIC",
+      "amountFils": 34500000,
+      "actorHandle": "BID-4821",
+      "timestamp": "2026-11-30T14:32:46.809Z"
+    },
+    {
+      "id": "pls-2",
+      "kind": "bid",
+      "lotId": "lot-103",
+      "lotNumber": "SAA-2026-103",
+      "vehicleLabel": "2023 Bentley Continental GT V8",
+      "amountFils": 62500000,
+      "actorHandle": "BID-7194",
+      "timestamp": "2026-11-30T14:24:46.809Z"
+    },
+    {
+      "id": "pls-3",
+      "kind": "bid",
+      "lotId": "lot-101",
+      "lotNumber": "SAA-2026-101",
+      "vehicleLabel": "2024 Toyota Land Cruiser 300 GXR",
+      "amountFils": 26250000,
+      "actorHandle": "BID-7194",
+      "timestamp": "2026-11-30T14:16:46.809Z"
+    },
+    {
+      "id": "pls-4",
+      "kind": "ending",
+      "lotId": "lot-102",
+      "lotNumber": "SAA-2026-102",
+      "vehicleLabel": "2023 Mercedes-Benz S 500 4MATIC",
+      "amountFils": 34500000,
+      "timestamp": "2026-11-30T14:34:46.809Z"
+    },
+    {
+      "id": "pls-5",
+      "kind": "sold",
+      "lotId": "lot-091",
+      "lotNumber": "SAA-2026-091",
+      "vehicleLabel": "2024 Lexus LX 600 VIP",
+      "amountFils": 49800000,
+      "actorHandle": "BID-4821",
+      "timestamp": "2026-11-02T14:38:46.809Z"
+    }
+  ],
+  "settings": {
+    "platformName": {
+      "ar": "مزادات ساهر للمركبات",
+      "en": "SAHER Vehicle Auctions"
+    },
+    "heroTitle": {
+      "ar": "ساهر لمزادات المركبات — وجهتك الرقمية للمزادات الاحترافية",
+      "en": "SAHER Vehicle Auctions — Your Digital Destination for Professional Auctions"
+    },
+    "heroSubtitle": {
+      "ar": "منصة متكاملة لعرض المركبات وإدارة المزادات والمزايدة الإلكترونية بكل سهولة وشفافية.",
+      "en": "An integrated institutional platform for vehicle listing, auction orchestration, and real-time digital bidding with complete transparency."
+    },
+    "heroImageUrl": "/src/assets/images/hero_saaed_auction_yard_1795353606339.jpg",
+    "logoUrl": "/assets/aistudio/ChatGPT_Image_Nov_23__2026__04_18_34_PM_54a6e944.webp",
+    "defaultLanguage": "ar",
+    "defaultCreditMultiplier": 10,
+    "antiSnipeWindowSec": 120,
+    "antiSnipeExtensionSec": 120,
+    "incrementTiers": [
+      {
+        "upToFils": 2000000,
+        "incrementFils": 50000
+      },
+      {
+        "upToFils": 10000000,
+        "incrementFils": 100000
+      },
+      {
+        "upToFils": 30000000,
+        "incrementFils": 250000
+      },
+      {
+        "upToFils": 0,
+        "incrementFils": 500000
+      }
+    ],
+    "contactPhone": "800-SAHER (800-72437)",
+    "contactEmail": "auctions@saher.ae",
+    "headquarters": {
+      "ar": "أبوظبي، دولة الإمارات العربية المتحدة — مجمع ساهر الرئيسي للمزادات والفحص",
+      "en": "Abu Dhabi, United Arab Emirates — SAHER Central Auction & Inspection Complex"
+    },
+    "termsText": {
+      "ar": "تخضع جميع عمليات المزايدة والبيع لأحكام ولوائح مزادات المركبات المعمول بها في دولة الإمارات العربية المتحدة. يلتزم المزايد المعتمد بسداد التأمين المالي واستكمال سداد قيمة الفاتورة خلال 3 أيام عمل من تاريخ اعتماد البيع. تُعرض المركبات وفق تقارير الفحص الفني الموثقة وبحالتها الراهنة في الساحة، ويُحظر أي تضارب مصالح أو مزايدة صورية من مقدم المركبة.",
+      "en": "All bidding and vehicle sales are governed by applicable UAE commercial auction regulations. Verified bidders must maintain an active security deposit and settle approved sale invoices within 3 business days. Vehicles are offered as-inspected with verified technical reports; seller shill bidding and conflict-of-interest bidding are strictly prohibited and audited."
+    },
+    "privacyText": {
+      "ar": "تلتزم منصة ساهر بحماية البيانات الشخصية وفق المرسوم بقانون اتحادي بشأن حماية البيانات الشخصية في دولة الإمارات العربية المتحدة. يتم إخفاء هوية المزايدين في شاشات العرض العامة عبر رموز مشفرة، ولا يتم تخزين أي بيانات بطاقات بنكية حساسة داخل قواعد بيانات المنصة.",
+      "en": "SAHER Vehicle Auctions safeguards personal data in alignment with UAE Federal Personal Data Protection Law. Public auction displays use anonymized bidder codes, and no sensitive payment card details are ever stored within the platform database."
+    },
+    "demoMode": true
+  },
+  "paymentTransactions": [
+    {
+      "id": "tx-1796050633668-9ae8",
+      "idempotencyKey": "smoke-1796050633665",
+      "userId": "usr-bidder-1",
+      "purpose": "security_deposit",
+      "amountFils": 100000,
+      "mode": "sandbox_test",
+      "gatewayName": "SAHER Hosted Checkout (Sandbox Test Mode)",
+      "status": "succeeded_test",
+      "createdAt": "2026-11-30T14:57:13.668Z",
+      "receiptNumber": "RCP-SAA-2026-45906",
+      "completedAt": "2026-11-30T14:57:13.679Z"
+    },
+    {
+      "id": "tx-1796050543587-c310",
+      "idempotencyKey": "smoke-1796050543585",
+      "userId": "usr-bidder-1",
+      "purpose": "security_deposit",
+      "amountFils": 100000,
+      "mode": "sandbox_test",
+      "gatewayName": "SAHER Hosted Checkout (Sandbox Test Mode)",
+      "status": "succeeded_test",
+      "createdAt": "2026-11-30T14:55:43.588Z",
+      "receiptNumber": "RCP-SAA-2026-27422",
+      "completedAt": "2026-11-30T14:55:43.595Z"
+    }
+  ]
+}

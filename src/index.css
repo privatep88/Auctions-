@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+:root {
+  --saaed-navy-dark: #0F2347;
+  --saaed-navy: #163A70;
+  --saaed-blue: #1E4B8F;
+  --saaed-tech: #168DC2;
+  --saaed-indigo: #39458A;
+  --saaed-crimson: #9E1F32;
+  --saaed-crimson-dark: #7D1725;
+  --saaed-burgundy: #9E1F32;
+  --saaed-pearl: #F4F6F9;
+  --saaed-charcoal: #142642;
+  --saaed-silver: #DDE5EE;
+  --saaed-muted: #5C6F88;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  background-color: var(--saaed-pearl);
+  color: var(--saaed-charcoal);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[lang="en"] body {
+  font-family: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+}
+
+.font-numeric {
+  font-family: "Plus Jakarta Sans", "IBM Plex Mono", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* SAAED corporate gradients derived from Master Visual Reference */
+.saaed-ribbon-gradient {
+  background: linear-gradient(90deg, #10254D 0%, #1B4689 52%, #168DC2 100%);
+}
+
+.saaed-btn-crimson {
+  background: linear-gradient(180deg, #A92438 0%, #831727 100%);
+  box-shadow: 0 3px 10px rgba(131, 23, 39, 0.28);
+}
+
+.saaed-btn-crimson:hover {
+  background: linear-gradient(180deg, #BC2A40 0%, #931B2D 100%);
+}
+
+.saaed-btn-navy {
+  background: linear-gradient(180deg, #1B4482 0%, #122E5C 100%);
+  box-shadow: 0 3px 10px rgba(18, 46, 92, 0.24);
+}
+
+.saaed-btn-navy:hover {
+  background: linear-gradient(180deg, #215096 0%, #16386F 100%);
+}
+
+.saaed-kpi-bar {
+  background: #ffffff;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 12px 32px rgba(15, 35, 71, 0.09);
+}
+
+.saaed-card {
+  background: #ffffff;
+  border: 1px solid #DDE5EE;
+  box-shadow: 0 4px 16px rgba(15, 35, 71, 0.045);
+}
+
+.saher-vehicle-card {
+  background: #ffffff;
+  border: 1px solid #DCE5F0;
+  box-shadow: 0 6px 22px rgba(15, 35, 71, 0.06);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 240ms ease;
+}
+
+.saher-vehicle-card:hover {
+  transform: translateY(-4px);
+  border-color: #B9CAE0;
+  box-shadow: 0 16px 36px rgba(15, 35, 71, 0.13);
+}
+
+@keyframes saher-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.saher-img-skeleton {
+  background: linear-gradient(90deg, #E8EEF5 25%, #F5F8FC 50%, #E8EEF5 75%);
+  background-size: 200% 100%;
+  animation: saher-shimmer 1.5s ease-in-out infinite;
+}
+
+.saaed-footer-bg {
+  background: linear-gradient(90deg, #0D1E3E 0%, #153366 48%, #0E2144 100%);
+}
+
+/* Smooth horizontal ticker without layout thrash */
+@keyframes pulse-marquee-ltr {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes pulse-marquee-rtl {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(50%); }
+}
+
+.animate-pulse-marquee-ltr {
+  animation: pulse-marquee-ltr 42s linear infinite;
+}
+
+.animate-pulse-marquee-rtl {
+  animation: pulse-marquee-rtl 42s linear infinite;
+}
+
+.animate-pulse-marquee-ltr:hover,
+.animate-pulse-marquee-rtl:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-marquee-ltr,
+  .animate-pulse-marquee-rtl,
+  .saher-img-skeleton {
+    animation: none;
+  }
+}
+
+/* Corporate A4 / A3 Print Styling with full Arabic shaping support */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #142642 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-break-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
