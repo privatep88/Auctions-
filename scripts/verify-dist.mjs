@@ -147,6 +147,7 @@ if (!activeLogoRef) {
 // Collect every local image path referenced in key UI & seed modules
 const sourceFilesToScan = [
   'src/shared/brand.ts',
+  'src/data/vehicleCatalog.ts',
   'src/components/SectionBanner.tsx',
   'src/components/AuthModal.tsx',
   'src/components/AdminPortalView.tsx',
@@ -184,17 +185,46 @@ if (discoveredImageRefs.size === 0) {
   info.push(`Verified ${discoveredImageRefs.size} referenced platform/banner/vehicle image assets in dist/`);
 }
 
-// 6. Verify built JS bundles reference active logo and contain no raw /src/main.tsx calls
+// 6. Verify built JS bundles reference active logo, canonical public catalog lots/auctions,
+//    and contain no raw /src/main.tsx calls or private server credentials
 const distAssetsDir = path.join(distDir, 'assets');
+const requiredLots = [
+  'SAA-2026-101',
+  'SAA-2026-102',
+  'SAA-2026-103',
+  'SAA-2026-104',
+  'SAA-2026-105',
+  'SAA-2026-106',
+  'SAA-2026-091',
+  'SAA-2026-092',
+  'SAA-2026-093',
+];
+const requiredAuctions = [
+  'SAAED-AUC-2026-41',
+  'SAAED-GOV-2026-12',
+  'SAAED-AUC-2026-40',
+];
+
 if (fs.existsSync(distAssetsDir)) {
   const bundleFiles = fs.readdirSync(distAssetsDir).filter((f) => f.endsWith('.js'));
   let logoReferencedInBundle = false;
+  const foundLots = new Set();
+  const foundAuctions = new Set();
   const activeLogoBasename = activeLogoRef ? path.basename(activeLogoRef) : '';
 
   for (const bf of bundleFiles) {
     const content = fs.readFileSync(path.join(distAssetsDir, bf), 'utf8');
     if (activeLogoBasename && content.includes(activeLogoBasename)) {
       logoReferencedInBundle = true;
+    }
+    for (const lotNo of requiredLots) {
+      if (content.includes(lotNo)) foundLots.add(lotNo);
+    }
+    for (const aucCode of requiredAuctions) {
+      if (content.includes(aucCode)) foundAuctions.add(aucCode);
+    }
+    if (/passwordHash|scryptSync|process\.env\.SAAED_ADMIN_PASSCODE|DEP-UAE-88412|INV-SAA-2026-0091/.test(content)) {
+      fail(`Built JS bundle ${bf} unexpectedly references server-only authentication or financial internals.`);
     }
     if (/import\(["']\/src\/main\.tsx["']\)/.test(content)) {
       fail(`Built JS bundle ${bf} contains direct reference to /src/main.tsx.`);
@@ -204,6 +234,17 @@ if (fs.existsSync(distAssetsDir)) {
   if (activeLogoBasename && !logoReferencedInBundle) {
     fail(`Active logo "${activeLogoBasename}" is not referenced by any built JS bundle.`);
   }
+  for (const lotNo of requiredLots) {
+    if (!foundLots.has(lotNo)) {
+      fail(`Missing canonical static catalog lot "${lotNo}" in built JS bundles.`);
+    }
+  }
+  for (const aucCode of requiredAuctions) {
+    if (!foundAuctions.has(aucCode)) {
+      fail(`Missing canonical static catalog auction "${aucCode}" in built JS bundles.`);
+    }
+  }
+  info.push(`Verified ${foundLots.size} canonical lots and ${foundAuctions.size} auctions bundled in dist/assets`);
 }
 
 if (errors.length > 0) {

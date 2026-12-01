@@ -14,6 +14,7 @@ export const AuthModal: React.FC = () => {
     settings,
     adminClaimRequired,
     demoMode,
+    isStaticPreview,
     apiFetch,
     setAuthSession,
     switchDemoRole,
@@ -37,6 +38,14 @@ export const AuthModal: React.FC = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (isStaticPreview) {
+      setErrorMsg(
+        lang === 'ar'
+          ? 'تسجيل الدخول وإنشاء الحسابات يتطلبان الاتصال بخادم ساهر الحي (غير متاح في الاستضافة الثابتة).'
+          : 'Sign-in and account registration require the live SAHER Node.js backend server.'
+      );
+      return;
+    }
     setErrorMsg('');
     setSuccessMsg('');
     setSubmitting(true);
@@ -228,6 +237,14 @@ export const AuthModal: React.FC = () => {
               </button>
             </div>
           </div>
+
+          {isStaticPreview && (
+            <div className="mb-4 p-3 rounded-lg bg-[#EEF5FC] border border-[#C9DCF2] text-xs text-[#143566] leading-relaxed">
+              {lang === 'ar'
+                ? 'تنبيه: هذه النسخة منشورة ككتالوج ثابت للاستعراض. يتطلب تسجيل الدخول والمزايدة الحية تشغيل خادم المنصة.'
+                : 'Note: This deployment is hosted as a static catalog showcase. Sign-in and live bidding require the active backend server.'}
+            </div>
+          )}
 
           <form onSubmit={handleSubmit} className="space-y-4">
             {mode === 'claim_admin' && (

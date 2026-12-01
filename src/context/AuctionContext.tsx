@@ -2,6 +2,7 @@ import React, { createContext, useCallback, useContext, useEffect, useMemo, useR
 import type {
   Auction,
   AutoBid,
+  BilingualText,
   BootstrapPayload,
   Category,
   EnrichedLot,
@@ -15,6 +16,9 @@ import type {
   UserRole,
   WsServerEvent,
 } from '../shared/types';
+import { createStaticShowcaseBootstrap } from '../data/vehicleCatalog';
+
+export type CatalogStatus = 'loading' | 'live_server' | 'static_catalog' | 'empty' | 'error';
 
 export type AppView =
   | 'home'
@@ -47,6 +51,9 @@ interface AuctionContextValue {
   view: AppView;
   setView: (v: AppView) => void;
   loading: boolean;
+  catalogStatus: CatalogStatus;
+  catalogError: BilingualText | null;
+  isStaticPreview: boolean;
   wsConnected: boolean;
   onlineCount: number;
   nowMs: number;
@@ -112,6 +119,9 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
   const tokenRef = useRef<string | null>(null);
 
   const [demoMode, setDemoMode] = useState(true);
+  const [catalogStatus, setCatalogStatus] = useState<CatalogStatus>('loading');
+  const [catalogError, setCatalogError] = useState<BilingualText | null>(null);
+  const [isStaticPreview, setIsStaticPreview] = useState(false);
   const [adminClaimRequired, setAdminClaimRequired] = useState(false);
   const [currentUser, setCurrentUser] = useState<User | null>(null);
   const [settings, setSettings] = useState<PlatformSettings | null>(null);
@@ -178,50 +188,101 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
       if (activeToken) {
         headers.Authorization = `Bearer ${activeToken}`;
       }
-      const res = await fetch(url, { ...options, headers });
-      let data: unknown = {};
       try {
-        data = await res.json();
+        const res = await fetch(url, { ...options, headers });
+        const contentType = res.headers.get('content-type') || '';
+        let data: unknown = {};
+        if (contentType.includes('application/json') || res.status !== 404) {
+          try {
+            data = await res.json();
+          } catch {
+            data = {};
+          }
+        }
+        return { ok: res.ok, status: res.status, data: data as T };
       } catch {
-        data = {};
+        return { ok: false, status: 0, data: {} as T };
       }
-      return { ok: res.ok, status: res.status, data: data as T };
     },
     []
   );
 
   const refreshBootstrap = useCallback(
     async (overrideToken?: string | null) => {
+      setCatalogError(null);
       const res = await apiFetch<BootstrapPayload>('/api/bootstrap', { method: 'GET' }, overrideToken);
-      if (res.ok && res.data) {
-        const d = res.data;
-        setClockOffsetMs(d.serverTimeMs - Date.now());
-        setNowMs(d.serverTimeMs);
-        setDemoMode(d.demoMode);
-        setAdminClaimRequired(d.adminClaimRequired);
-        setCurrentUser(d.currentUser);
-        setSettings(d.settings);
-        setCategories(d.categories);
-        setAuctions(d.auctions);
-        setLots(d.lots);
-        setPulse(d.pulse);
-        setNotifications(d.notifications);
-        setFeeRules(d.feeRules);
-        setMyAutoBids(d.myAutoBids || []);
-        setRoleMatrix(d.roleMatrix);
+      const d = res.data as Partial<BootstrapPayload> | undefined;
+      const hasValidBootstrapShape = Boolean(
+        res.ok &&
+          d &&
+          Array.isArray(d.lots) &&
+          Array.isArray(d.auctions) &&
+          Array.isArray(d.categories) &&
+          d.settings
+      );
+
+      if (hasValidBootstrapShape && d) {
+        const payload = d as BootstrapPayload;
+        setClockOffsetMs(payload.serverTimeMs - Date.now());
+        setNowMs(payload.serverTimeMs);
+        setDemoMode(payload.demoMode);
+        setAdminClaimRequired(payload.adminClaimRequired);
+        setCurrentUser(payload.currentUser);
+        setSettings(payload.settings);
+        setCategories(payload.categories);
+        setAuctions(payload.auctions);
+        setLots(payload.lots);
+        setPulse(payload.pulse);
+        setNotifications(payload.notifications);
+        setFeeRules(payload.feeRules);
+        setMyAutoBids(payload.myAutoBids || []);
+        setRoleMatrix(payload.roleMatrix);
+        setIsStaticPreview(false);
+        setCatalogError(null);
+        setCatalogStatus(payload.lots.length > 0 ? 'live_server' : 'empty');
+      } else if (res.status >= 500) {
+        setCatalogStatus('error');
+        setCatalogError({
+          ar: 'تعذر الاتصال بقاعدة بيانات المزادات بسبب خطأ في الخادم. يرجى إعادة المحاولة.',
+          en: 'Unable to load auction inventory due to a server error. Please retry.',
+        });
+      } else {
+        // Static deployment fallback (e.g. GitHub Pages where /api/bootstrap returns 404 or HTML)
+        const fallback = createStaticShowcaseBootstrap(Date.now());
+        setClockOffsetMs(0);
+        setNowMs(fallback.serverTimeMs);
+        setDemoMode(false);
+        setAdminClaimRequired(false);
+        setCurrentUser(null);
+        setSettings(fallback.settings);
+        setCategories(fallback.categories);
+        setAuctions(fallback.auctions);
+        setLots(fallback.lots);
+        setPulse(fallback.pulse);
+        setNotifications([]);
+        setFeeRules(fallback.feeRules);
+        setMyAutoBids([]);
+        setRoleMatrix(fallback.roleMatrix);
+        setIsStaticPreview(true);
+        setCatalogError(null);
+        setCatalogStatus('static_catalog');
       }
       setLoading(false);
     },
     [apiFetch]
   );
 
-  // Initial load: bootstrap as verified bidder demo if demoMode or guest
+  // Initial load: bootstrap from live server or verified static catalog fallback
   useEffect(() => {
     refreshBootstrap(null);
   }, [refreshBootstrap]);
 
-  // Real-time WebSocket connection with auto-reconnect & missed-event resync
+  // Real-time WebSocket connection (enabled only when live backend server is active)
   useEffect(() => {
+    if (catalogStatus !== 'live_server' && catalogStatus !== 'empty') {
+      setWsConnected(false);
+      return;
+    }
     let ws: WebSocket | null = null;
     let reconnectTimer: number | null = null;
     let closed = false;
@@ -284,7 +345,7 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
       if (reconnectTimer) window.clearTimeout(reconnectTimer);
       if (ws) ws.close();
     };
-  }, [refreshBootstrap]);
+  }, [catalogStatus, refreshBootstrap]);
 
   const setAuthSession = useCallback(
     async (newToken: string | null, user: User | null) => {
@@ -296,8 +357,22 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
     [refreshBootstrap]
   );
 
+  const warnStaticReadOnly = useCallback(() => {
+    showNotice(
+      'warning',
+      lang === 'ar' ? 'يتطلب الاتصال بخادم المزادات الحي' : 'Live Auction Server Required',
+      lang === 'ar'
+        ? 'تعمل هذه النسخة المنشورة في وضع عرض الكتالوج الموثق للعرض فقط (Static Catalog Showcase). يتطلب تقديم المزايدات وتسجيل الدخول الفعلي تشغيل خادم المنصة الحي.'
+        : 'This static deployment runs in verified read-only catalog showcase mode. Live bidding, account authentication, and financial settlements require the active Node.js auction server.'
+    );
+  }, [lang, showNotice]);
+
   const switchDemoRole = useCallback(
     async (roleKey: string) => {
+      if (isStaticPreview) {
+        warnStaticReadOnly();
+        return;
+      }
       const res = await apiFetch<{ token: string | null; user: User | null; messageAr?: string; messageEn?: string }>(
         '/api/auth/demo-session',
         { method: 'POST', body: JSON.stringify({ roleKey }) }
@@ -312,7 +387,7 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
         );
       }
     },
-    [apiFetch, lang, setAuthSession, showNotice]
+    [apiFetch, isStaticPreview, lang, setAuthSession, showNotice, warnStaticReadOnly]
   );
 
   const logout = useCallback(async () => {
@@ -330,6 +405,10 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
 
   const toggleFavorite = useCallback(
     async (lotId: string) => {
+      if (isStaticPreview) {
+        warnStaticReadOnly();
+        return;
+      }
       if (!currentUser) {
         setAuthModalOpen(true);
         return;
@@ -342,7 +421,7 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
         setCurrentUser((prev) => (prev ? { ...prev, favorites: res.data.favorites } : prev));
       }
     },
-    [apiFetch, currentUser]
+    [apiFetch, currentUser, isStaticPreview, warnStaticReadOnly]
   );
 
   const markAllNotificationsRead = useCallback(async () => {
@@ -352,16 +431,24 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
   }, [apiFetch, currentUser]);
 
   const acceptTerms = useCallback(async () => {
+    if (isStaticPreview) {
+      warnStaticReadOnly();
+      return false;
+    }
     const res = await apiFetch<{ user: User }>('/api/auth/accept-terms', { method: 'POST' });
     if (res.ok && res.data.user) {
       setCurrentUser(res.data.user);
       return true;
     }
     return false;
-  }, [apiFetch]);
+  }, [apiFetch, isStaticPreview, warnStaticReadOnly]);
 
   const placeBid = useCallback(
     async (lotId: string, amountFils: number, isBuyNow = false): Promise<boolean> => {
+      if (isStaticPreview) {
+        warnStaticReadOnly();
+        return false;
+      }
       if (!currentUser) {
         setAuthModalOpen(true);
         return false;
@@ -411,11 +498,15 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
       );
       return true;
     },
-    [apiFetch, currentUser, lang, showNotice]
+    [apiFetch, currentUser, isStaticPreview, lang, showNotice, warnStaticReadOnly]
   );
 
   const configureAutoBid = useCallback(
     async (lotId: string, maxAmountFils: number): Promise<boolean> => {
+      if (isStaticPreview) {
+        warnStaticReadOnly();
+        return false;
+      }
       if (!currentUser) {
         setAuthModalOpen(true);
         return false;
@@ -445,11 +536,15 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
       );
       return true;
     },
-    [apiFetch, currentUser, lang, refreshBootstrap, showNotice]
+    [apiFetch, currentUser, isStaticPreview, lang, refreshBootstrap, showNotice, warnStaticReadOnly]
   );
 
   const cancelAutoBid = useCallback(
     async (lotId: string): Promise<boolean> => {
+      if (isStaticPreview) {
+        warnStaticReadOnly();
+        return false;
+      }
       if (!currentUser) return false;
       const res = await apiFetch<{ ok?: boolean; lot?: EnrichedLot; messageAr?: string; messageEn?: string }>(
         `/api/lots/${lotId}/autobid`,
@@ -476,7 +571,7 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
       );
       return true;
     },
-    [apiFetch, currentUser, lang, showNotice]
+    [apiFetch, currentUser, isStaticPreview, lang, showNotice, warnStaticReadOnly]
   );
 
   const toggleCompareLot = useCallback(
@@ -516,6 +611,9 @@ export const AuctionProvider: React.FC<{ children: React.ReactNode }> = ({ child
     view,
     setView,
     loading,
+    catalogStatus,
+    catalogError,
+    isStaticPreview,
     wsConnected,
     onlineCount,
     nowMs,

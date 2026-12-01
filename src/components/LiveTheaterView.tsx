@@ -39,6 +39,7 @@ export const LiveTheaterView: React.FC = () => {
     setSelectedLotId,
     nowMs,
     wsConnected,
+    isStaticPreview,
     onlineCount,
     feeRules,
     currentUser,
@@ -137,10 +138,20 @@ export const LiveTheaterView: React.FC = () => {
           <span className="inline-flex items-center gap-1.5 text-[#334660]">
             {wsConnected ? (
               <Wifi className="w-4 h-4 text-[#15803D]" />
+            ) : isStaticPreview ? (
+              <Wifi className="w-4 h-4 text-[#168DC2]" />
             ) : (
               <WifiOff className="w-4 h-4 text-[#982C37]" />
             )}
-            <span>{wsConnected ? t(lang, 'connectedLive') : t(lang, 'reconnecting')}</span>
+            <span>
+              {wsConnected
+                ? t(lang, 'connectedLive')
+                : isStaticPreview
+                  ? lang === 'ar'
+                    ? 'عرض الكتالوج الثابت'
+                    : 'Static Catalog Showcase'
+                  : t(lang, 'reconnecting')}
+            </span>
             <span className="font-numeric text-[#5A6B82]">({onlineCount})</span>
           </span>
           <button

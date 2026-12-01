@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import {
+  AlertCircle,
   ArrowLeft,
   ArrowRight,
   BadgeCheck,
@@ -17,6 +18,7 @@ import {
   Gavel,
   Gauge,
   Heart,
+  Info,
   LayoutGrid,
   MapPin,
   Radio,
@@ -365,6 +367,9 @@ export const HomeAndCatalogView: React.FC = () => {
     lots,
     pulse,
     wsConnected,
+    catalogStatus,
+    catalogError,
+    isStaticPreview,
     selectedCategoryFilter,
     setSelectedCategoryFilter,
     selectedAuctionFilter,
@@ -1026,6 +1031,19 @@ export const HomeAndCatalogView: React.FC = () => {
               </button>
             </div>
 
+            {isStaticPreview && (
+              <div className="mb-4 px-4 py-2.5 rounded-xl bg-[#EEF5FC] border border-[#C9DCF2] text-[#143566] text-xs flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 font-semibold">
+                  <Info className="w-4 h-4 text-[#168DC2] shrink-0" />
+                  <span>
+                    {lang === 'ar'
+                      ? 'وضع الكتالوج الموثق (GitHub Pages): يتم عرض جميع المركبات والمزادات وتقارير الفحص المعتمدة للعرض والاستكشاف؛ تتطلب المزايدة الحية تشغيل خادم المنصة.'
+                      : 'Verified Static Catalog Mode: All vehicles, auctions, inspection grades, and fee schedules are displayed for exploration; live bidding requires the Node.js server.'}
+                  </span>
+                </div>
+              </div>
+            )}
+
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
               {featuredLots.map((lot) => (
                 <ReferenceVehicleCard key={lot.id} lot={lot} />
@@ -1414,8 +1432,22 @@ export const HomeAndCatalogView: React.FC = () => {
         <div className="bg-white border border-[#DDE5EE] rounded-xl h-11 px-4 flex items-center gap-4 overflow-hidden shadow-xs">
           <div className="flex items-center gap-2 shrink-0 text-xs font-bold text-[#163A70] border-e border-[#DDE5EE] pe-4">
             <span
-              className={`w-2 h-2 rounded-full ${wsConnected ? 'bg-[#15803D]' : 'bg-[#B45309]'}`}
-              title={wsConnected ? t(lang, 'connectedLive') : t(lang, 'reconnecting')}
+              className={`w-2 h-2 rounded-full ${
+                wsConnected
+                  ? 'bg-[#15803D]'
+                  : isStaticPreview
+                    ? 'bg-[#168DC2]'
+                    : 'bg-[#B45309]'
+              }`}
+              title={
+                wsConnected
+                  ? t(lang, 'connectedLive')
+                  : isStaticPreview
+                    ? lang === 'ar'
+                      ? 'وضع الكتالوج الثابت'
+                      : 'Static Catalog Showcase'
+                    : t(lang, 'reconnecting')
+              }
             />
             <span>{lang === 'ar' ? 'نبض المزادات المباشر' : 'Live Auction Pulse'}</span>
           </div>
@@ -1886,8 +1918,25 @@ export const HomeAndCatalogView: React.FC = () => {
           )}
         </div>
 
-        {/* Full Filtered Vehicle Grid (Large Vertical Cards + Pagination / Show More) */}
-        {filteredLots.length === 0 ? (
+        {/* Full Filtered Vehicle Grid (Error / Empty / Results) */}
+        {catalogStatus === 'error' && lots.length === 0 ? (
+          <div className="saaed-card rounded-2xl py-16 px-6 text-center border-[#E6B8BF]">
+            <AlertCircle className="w-10 h-10 text-[#9E1F32] mx-auto mb-3" />
+            <p className="text-sm font-bold text-[#142642]">
+              {catalogError?.[lang] ||
+                (lang === 'ar'
+                  ? 'تعذر تحميل المركبات من الخادم.'
+                  : 'Unable to load vehicles from server.')}
+            </p>
+            <button
+              type="button"
+              onClick={() => refreshBootstrap(null)}
+              className="mt-4 saaed-btn-crimson px-5 py-2.5 text-xs font-bold text-white rounded-xl cursor-pointer"
+            >
+              {lang === 'ar' ? 'إعادة المحاولة' : 'Retry Connection'}
+            </button>
+          </div>
+        ) : filteredLots.length === 0 ? (
           <div className="saaed-card rounded-2xl py-16 px-6 text-center">
             <Gauge className="w-10 h-10 text-[#8395AB] mx-auto mb-3" />
             <p className="text-sm font-semibold text-[#334660]">{t(lang, 'noResults')}</p>
